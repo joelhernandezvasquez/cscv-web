@@ -35,9 +35,9 @@ export interface HistoriaStep {
 
 export const HISTORIA_FACTS: HistoriaFact[] = [
   { value: '1982', label: 'Fundada en Samaná, RD' },
-  { value: '41 años', label: 'De reconocimiento eclesial' },
+  { value: '44 años', label: 'De reconocimiento eclesial' },
   { value: '9', label: 'Países' },
-  { value: '30', label: 'Casas establecidas' },
+  { value: '31', label: 'Casas establecidas' },
 ];
 
 export const HISTORIA_TIMELINE: HistoriaMilestone[] = [
@@ -64,6 +64,7 @@ export const HISTORIA_US_CITIES: HistoriaCity[] = [
   'Omaha',
   'El Paso',
   'Boston',
+  'Dallas',
 ].map(name => ({ name, highlight: name === 'Brooklyn' }));
 
 export const HISTORIA_VOCATIONS: HistoriaVocation[] = [

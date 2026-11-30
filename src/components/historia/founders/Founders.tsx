@@ -9,7 +9,7 @@ export const HistoriaFounders = () => {
         Los primeros ocho miembros de la Comunidad fueron el Siervo de Dios Padre Emiliano Tardif, M.S.C.; el Diácono Evaristo y su esposa, Yolanda Guzmán; María Armenteros Malla; John y Nidia Fleury; Pura Deogracia; y Emenegilda Almánzar.
       </p>
       <p className={style.founders_body}>
-        Cuenta con el reconocimiento eclesial de la Conferencia Episcopal de la República Dominicana desde hace 41 años. Se encuentra presente en nueve países y ha establecido 30 casas.
+        Cuenta con el reconocimiento eclesial de la Conferencia Episcopal de la República Dominicana desde hace 44 años. Se encuentra presente en nueve países y ha establecido 31 casas.
       </p>
 
       <div className={style.founders_us}>
@@ -24,7 +24,6 @@ export const HistoriaFounders = () => {
             </li>
           ))}
         </ul>
-        <span className={style.founders_us_outro}>Además de una Célula Fraterna en Dallas.</span>
       </div>
     </SectionShell>
   );

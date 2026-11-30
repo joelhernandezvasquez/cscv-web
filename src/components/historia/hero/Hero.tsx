@@ -21,7 +21,7 @@ export const HistoriaHero = () => {
         <div className={style.hero_media}>
           <img
             className={style.hero_image}
-            src="/images/comunidad.jpeg"
+            src="/images/comunidad.jpg"
             alt="Miembros de la Comunidad Siervos de Cristo Vivo reunidos"
           />
           <ul className={style.hero_facts}>
