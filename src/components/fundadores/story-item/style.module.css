@@ -1,0 +1,89 @@
+.story_item{
+  /* design tokens (scoped to this section) */
+  --fundadores_ink:#2a2523;
+  --fundadores_red:#c8161d;
+  --fundadores_cream:#f5eee6;
+  --fundadores_border:#e3d8cb;
+  --fundadores_body:#555a66;
+
+  overflow:hidden;
+  background:#fff;
+  border:1px solid var(--fundadores_border);
+  border-radius:20px;
+  color:var(--fundadores_ink);
+}
+
+.story_summary{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:clamp(16px, 3.5vw, 22px) clamp(16px, 3.5vw, 24px);
+  cursor:pointer;
+  list-style:none;
+}
+
+.story_summary::-webkit-details-marker{
+  display:none;
+}
+
+.story_summary:focus-visible{
+  outline:2px solid var(--fundadores_red);
+  outline-offset:-2px;
+  border-radius:20px;
+}
+
+.story_heading{
+  display:flex;
+  align-items:baseline;
+  gap:14px;
+}
+
+.story_number{
+  font-size:13px;
+  font-weight:800;
+  color:var(--fundadores_red);
+}
+
+.story_title{
+  font-size:clamp(19px, 4.6vw, 24px);
+  font-weight:800;
+  letter-spacing:-0.01em;
+  line-height:1.2;
+}
+
+.story_sign{
+  display:grid;
+  flex:none;
+  place-items:center;
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  background:var(--fundadores_cream);
+  font-size:20px;
+  font-weight:700;
+  line-height:1;
+  color:var(--fundadores_red);
+}
+
+.story_sign::before{
+  content:"+";
+}
+
+.story_item[open] .story_sign::before{
+  content:"\2212";
+}
+
+.story_body{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  padding:0 clamp(16px, 3.5vw, 24px) clamp(20px, 4vw, 28px);
+  font-size:17px;
+  line-height:1.65;
+  color:var(--fundadores_body);
+}
+
+.story_body p{
+  margin:0;
+}

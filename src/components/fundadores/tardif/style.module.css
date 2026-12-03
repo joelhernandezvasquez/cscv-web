@@ -1,0 +1,268 @@
+.tardif_root{
+  /* design tokens (scoped to this section) */
+  --fundadores_ink:#2a2523;
+  --fundadores_red:#c8161d;
+  --fundadores_gold:#f5b335;
+  --fundadores_cream:#f5eee6;
+  --fundadores_border:#e3d8cb;
+  --fundadores_body:#555a66;
+  --fundadores_text:#40444e;
+
+  color:var(--fundadores_ink);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ---------- intro ---------- */
+.tardif_intro{
+  max-width:1280px;
+  margin:0 auto;
+  padding:clamp(32px, 6vw, 56px) 24px 0;
+}
+
+.tardif_intro_grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap:clamp(28px, 5vw, 48px);
+  align-items:center;
+}
+
+.tardif_photo{
+  position:relative;
+  box-sizing:border-box;
+  width:100%;
+  max-width:420px;
+  margin:0 auto;
+  padding:0 20px 20px 0;
+}
+
+.tardif_photo_block{
+  position:absolute;
+  inset:32px 0 0 32px;
+  background:var(--fundadores_red);
+  border-radius:0 0 120px 0;
+}
+
+.tardif_photo_img{
+  position:relative;
+  display:block;
+  width:100%;
+  aspect-ratio:6 / 7;
+  object-fit:cover;
+  border-radius:0 0 110px 0;
+}
+
+.tardif_tag{
+  display:inline-block;
+  padding:6px 12px;
+  border-radius:999px;
+  background:var(--fundadores_cream);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:var(--fundadores_red);
+}
+
+.tardif_name{
+  margin:16px 0 0;
+  font-size:clamp(36px, 4.4vw, 60px);
+  font-weight:800;
+  letter-spacing:-0.03em;
+  line-height:1;
+  text-wrap:balance;
+}
+
+.tardif_name_suffix{
+  color:var(--fundadores_red);
+}
+
+.tardif_facts{
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0, 1fr));
+  gap:clamp(8px, 2vw, 12px);
+  margin:28px 0 0;
+  padding:0;
+  list-style:none;
+}
+
+.tardif_fact{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  padding:clamp(10px, 2.5vw, 14px) clamp(10px, 2.8vw, 16px);
+  background:#fff;
+  border:1px solid var(--fundadores_border);
+  border-radius:16px;
+}
+
+.tardif_fact_label{
+  font-size:12px;
+  font-weight:600;
+  color:var(--fundadores_body);
+}
+
+.tardif_fact_value{
+  margin-top:2px;
+  font-size:clamp(20px, 5vw, 24px);
+  font-weight:800;
+  letter-spacing:-0.02em;
+}
+
+.tardif_fact_detail{
+  font-size:13px;
+  color:var(--fundadores_body);
+}
+
+.tardif_lead{
+  max-width:60ch;
+  margin:28px 0 0;
+  font-size:17px;
+  line-height:1.65;
+  color:var(--fundadores_body);
+  text-wrap:pretty;
+}
+
+/* ---------- shared label ---------- */
+.tardif_label{
+  margin:0;
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--fundadores_red);
+}
+
+/* ---------- su camino ---------- */
+.tardif_path{
+  max-width:1280px;
+  margin:0 auto;
+  padding:clamp(48px, 8vw, 72px) 24px 0;
+}
+
+.tardif_timeline{
+  display:flex;
+  gap:14px;
+  margin:0;
+  padding:20px 0 8px;
+  list-style:none;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+}
+
+.tardif_milestone{
+  display:flex;
+  flex:0 0 clamp(150px, 40vw, 190px);
+  flex-direction:column;
+  padding-top:14px;
+  border-top:3px solid var(--fundadores_red);
+  scroll-snap-align:start;
+}
+
+.tardif_milestone_year{
+  font-size:30px;
+  font-weight:800;
+  letter-spacing:-0.02em;
+  line-height:1;
+}
+
+.tardif_milestone_text{
+  margin-top:8px;
+  font-size:14px;
+  line-height:1.45;
+  color:var(--fundadores_body);
+}
+
+/* ---------- su historia ---------- */
+.tardif_story{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  box-sizing:content-box;
+  max-width:780px;
+  margin:0 auto;
+  padding:clamp(40px, 7vw, 64px) 24px 0;
+}
+
+.tardif_story .tardif_label{
+  margin-bottom:8px;
+}
+
+.tardif_quote{
+  margin:6px 0;
+  padding:4px 0 4px 20px;
+  border-left:3px solid var(--fundadores_red);
+  font-size:clamp(19px, 4.4vw, 23px);
+  font-weight:700;
+  line-height:1.45;
+  color:var(--fundadores_ink);
+}
+
+.tardif_story_img{
+  display:block;
+  width:100%;
+  max-height:360px;
+  object-fit:cover;
+  object-position:50% 20%;
+  border-radius:14px 80px 14px 14px;
+}
+
+.tardif_testimony{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  padding:clamp(16px, 4vw, 24px);
+  background:var(--fundadores_cream);
+  border-radius:16px;
+  font-size:17px;
+  line-height:1.65;
+  color:var(--fundadores_text);
+}
+
+/* ---------- closing banner ---------- */
+.tardif_banner_section{
+  max-width:1280px;
+  margin:clamp(48px, 8vw, 72px) auto 0;
+  padding:0 24px;
+}
+
+.tardif_banner{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  overflow:hidden;
+  background:var(--fundadores_ink);
+  border-radius:28px;
+}
+
+.tardif_banner_img{
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:320px;
+  max-height:460px;
+  object-fit:cover;
+}
+
+.tardif_banner_text{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:16px;
+  padding:clamp(28px, 5vw, 56px);
+}
+
+.tardif_banner_kicker{
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--fundadores_gold);
+}
+
+.tardif_banner_statement{
+  margin:0;
+  font-size:clamp(24px, 3vw, 34px);
+  font-weight:700;
+  letter-spacing:-0.02em;
+  line-height:1.25;
+  color:#fff;
+}

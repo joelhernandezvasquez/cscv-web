@@ -36,7 +36,7 @@ export const menuNavigation:MenuNavigation[] =  [
                 id:'004',
                 item:'Fundadores',
                 itemEn:'Founders',
-                link:'/construction'
+                link:'/fundadores'
             },
         ]
     },
