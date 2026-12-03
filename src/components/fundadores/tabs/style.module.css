@@ -1,0 +1,153 @@
+.tabs_root{
+  /* design tokens (scoped to this section) */
+  --fundadores_ink:#2a2523;
+  --fundadores_red:#c8161d;
+  --fundadores_border:#e3d8cb;
+
+  margin-top:clamp(32px, 5vw, 48px);
+  color:var(--fundadores_ink);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* static bar: scrolls away with the page */
+.tabs_bar{
+  background:#fff;
+  border-top:1px solid var(--fundadores_border);
+  border-bottom:1px solid var(--fundadores_border);
+}
+
+.tabs_bar_inner{
+  display:flex;
+  gap:8px;
+  max-width:1280px;
+  margin:0 auto;
+  padding:10px 24px;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+
+.tabs_bar_inner::-webkit-scrollbar{
+  display:none;
+}
+
+.tabs_chip,
+.tabs_chip_active{
+  display:flex;
+  flex:none;
+  align-items:center;
+  gap:10px;
+  padding:6px 18px 6px 6px;
+  border:1px solid var(--fundadores_border);
+  border-radius:999px;
+  background:#fff;
+  font:inherit;
+  color:var(--fundadores_ink);
+  cursor:pointer;
+  transition:background .2s, border-color .2s, color .2s;
+}
+
+.tabs_chip:hover{
+  border-color:var(--fundadores_red);
+}
+
+.tabs_chip_active{
+  border-color:var(--fundadores_red);
+  background:var(--fundadores_red);
+  color:#fff;
+}
+
+.tabs_chip:focus-visible,
+.tabs_chip_active:focus-visible,
+.tabs_next:focus-visible{
+  outline:2px solid var(--fundadores_ink);
+  outline-offset:2px;
+}
+
+.tabs_chip_photo{
+  width:36px;
+  height:36px;
+  flex:none;
+  border-radius:50%;
+  object-fit:cover;
+  background:var(--fundadores_border);
+}
+
+.tabs_chip_name{
+  font-size:14px;
+  font-weight:700;
+  white-space:nowrap;
+}
+
+.tabs_next_wrap{
+  max-width:1280px;
+  margin:0 auto;
+  padding:clamp(48px, 8vw, 72px) 24px clamp(56px, 10vw, 96px);
+}
+
+.tabs_next{
+  display:flex;
+  width:100%;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  padding:clamp(14px, 3vw, 20px) clamp(14px, 3vw, 24px);
+  border:1px solid var(--fundadores_border);
+  border-radius:20px;
+  background:#fff;
+  font:inherit;
+  color:var(--fundadores_ink);
+  text-align:left;
+  cursor:pointer;
+  transition:border-color .2s;
+}
+
+.tabs_next:hover{
+  border-color:var(--fundadores_red);
+}
+
+.tabs_next_who{
+  display:flex;
+  min-width:0;
+  align-items:center;
+  gap:16px;
+}
+
+.tabs_next_photo{
+  width:56px;
+  height:56px;
+  flex:none;
+  border-radius:50%;
+  object-fit:cover;
+  background:var(--fundadores_border);
+}
+
+.tabs_next_text{
+  display:flex;
+  min-width:0;
+  flex-direction:column;
+}
+
+.tabs_next_label{
+  font-size:13px;
+  font-weight:600;
+  color:#555a66;
+}
+
+.tabs_next_name{
+  font-size:clamp(19px, 4.6vw, 24px);
+  font-weight:800;
+  letter-spacing:-0.01em;
+  line-height:1.2;
+}
+
+.tabs_next_arrow{
+  display:grid;
+  flex:none;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  background:var(--fundadores_red);
+  font-size:20px;
+  color:#fff;
+}

@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/components/fundadores/tardif/style.module.css"
+        ],
+        "createdAt": "2026-12-03T20:00:33.561Z",
+        "reason": "specs/12-fundadores-page.md (status Approved by the user) specifies a red 3px left border on the blockquote in Tardif story item 01; pull-quote rule, not a card accent"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/components/fundadores/evaristo/style.module.css"
+        ],
+        "createdAt": "2026-12-03T20:01:58.962Z",
+        "reason": "specs/12-fundadores-page.md (status Approved by the user) specifies a red 3px left border on the blockquote in Evaristo story item 02; pull-quote rule, not a card accent"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "src/components/fundadores/evaristo/style.module.css"
+        ],
+        "createdAt": "2026-12-03T20:01:58.972Z",
+        "reason": "specs/12-fundadores-page.md (status Approved by the user) specifies the red L-shaped corner frame (12px top and left border, radius 24px 0 0 0) behind the Evaristo portrait; decorative frame from the template, not a card"
+      }
+    ]
+  }
+}
