@@ -1,5 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
-import { EVARISTO_VALUES } from "@/constants/fundadores";
+import { EVARISTO_FACTS, EVARISTO_VALUES } from "@/constants/fundadores";
 import { StoryItem } from "../story-item/StoryItem";
 import style from "./style.module.css";
 
@@ -24,6 +24,15 @@ export const FundadoresEvaristo = () => {
             <p className={style.evaristo_tagline}>
               El Diácono de la palabra de fuego, el siervo de la proclamación poderosa.
             </p>
+            <ul className={style.evaristo_facts}>
+              {EVARISTO_FACTS.map(fact => (
+                <li key={fact.label} className={style.evaristo_fact}>
+                  <span className={style.evaristo_fact_label}>{fact.label}</span>
+                  <span className={style.evaristo_fact_value}>{fact.value}</span>
+                  {fact.detail && <span className={style.evaristo_fact_detail}>{fact.detail}</span>}
+                </li>
+              ))}
+            </ul>
             <ul className={style.evaristo_values}>
               {EVARISTO_VALUES.map(value => (
                 <li key={value} className={style.evaristo_value}>{value}</li>

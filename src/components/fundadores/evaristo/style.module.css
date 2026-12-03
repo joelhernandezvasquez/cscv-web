@@ -79,6 +79,43 @@
   color:var(--fundadores_red);
 }
 
+.evaristo_facts{
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0, 1fr));
+  gap:clamp(8px, 2vw, 12px);
+  margin:24px 0 0;
+  padding:0;
+  list-style:none;
+}
+
+.evaristo_fact{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  padding:clamp(10px, 2.5vw, 14px) clamp(10px, 2.8vw, 16px);
+  background:#fff;
+  border:1px solid var(--fundadores_border);
+  border-radius:16px;
+}
+
+.evaristo_fact_label{
+  font-size:12px;
+  font-weight:600;
+  color:#555a66;
+}
+
+.evaristo_fact_value{
+  margin-top:2px;
+  font-size:clamp(20px, 5vw, 24px);
+  font-weight:800;
+  letter-spacing:-0.02em;
+}
+
+.evaristo_fact_detail{
+  font-size:13px;
+  color:#555a66;
+}
+
 .evaristo_values{
   display:flex;
   flex-wrap:wrap;

@@ -67,6 +67,12 @@ export const EVARISTO_VALUES: string[] = [
   'Transformación en Cristo',
 ];
 
+export const EVARISTO_FACTS: FounderFact[] = [
+  { label: 'Nació', value: '1945', detail: '2 de febrero' },
+  { label: 'Encuentro con el Señor', value: '1973' },
+  { label: 'Ordenación de diácono', value: '1990', detail: '21 de enero' },
+];
+
 export const MARIA_FACTS: FounderFact[] = [
   { label: 'Encuentro con el Señor', value: '1973' },
   { label: 'Madre de', value: '5 hijos' },
@@ -80,4 +86,6 @@ export const MARIA_COUNTRIES: string[] = [
   'Italia',
   'España',
   'Estados Unidos',
+  'Costa Rica',
+  'Costa de Marfil',
 ];
