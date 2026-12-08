@@ -1,0 +1,166 @@
+.chapter{
+  /* design tokens (scoped to this section) */
+  --carisma_ink:#2a2523;
+  --carisma_red:#c8161d;
+  --carisma_gold:#f5b335;
+  --carisma_cream:#f5eee6;
+  --carisma_border:#e3d8cb;
+  --carisma_body:#555a66;
+  --carisma_on_dark:#e9eaee;
+
+  color:var(--carisma_ink);
+  -webkit-font-smoothing:antialiased;
+}
+
+.block{
+  max-width:1280px;
+  margin:0 auto;
+  padding:clamp(40px, 6vw, 72px) 24px 0;
+}
+
+.label{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--carisma_red);
+}
+
+.label_bar{
+  width:28px;
+  height:3px;
+  flex:none;
+  border-radius:2px;
+  background:var(--carisma_red);
+}
+
+.h2{
+  max-width:780px;
+  margin:18px 0 0;
+  font-size:clamp(36px, 4.4vw, 60px);
+  font-weight:800;
+  letter-spacing:-0.03em;
+  line-height:1;
+  text-wrap:balance;
+}
+
+.text{
+  max-width:780px;
+  margin:28px 0 0;
+  font-size:17px;
+  line-height:1.65;
+  color:var(--carisma_body);
+}
+
+.image{
+  display:block;
+  width:100%;
+  max-height:440px;
+  border-radius:20px;
+  object-fit:cover;
+  background:var(--carisma_border);
+}
+
+/* Intro */
+.intro_grid,
+.assembly{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  align-items:center;
+  gap:clamp(28px, 5vw, 64px);
+}
+
+.intro_text{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  font-size:17px;
+  line-height:1.65;
+  color:var(--carisma_body);
+}
+
+.intro_text p{
+  margin:0;
+}
+
+.intro_text .label{
+  margin-bottom:6px;
+}
+
+.intro_text .lead{
+  font-size:clamp(24px, 2.8vw, 32px);
+  font-weight:700;
+  letter-spacing:-0.02em;
+  line-height:1.2;
+  text-wrap:balance;
+  color:var(--carisma_ink);
+}
+
+.intro_text strong{
+  font-weight:700;
+  color:var(--carisma_ink);
+}
+
+.assembly .text{
+  margin:0;
+}
+
+/* Thanksgiving statement (ink panel) */
+.thanks_panel{
+  padding:clamp(28px, 5vw, 56px);
+  border-radius:28px;
+  background:var(--carisma_ink);
+}
+
+.thanks_text{
+  max-width:900px;
+  margin:0;
+  font-size:clamp(20px, 2.4vw, 26px);
+  font-weight:700;
+  letter-spacing:-0.01em;
+  line-height:1.4;
+  color:#fff;
+}
+
+.thanks_verse{
+  font-weight:800;
+  font-style:normal;
+  color:var(--carisma_gold);
+}
+
+.thanks_ref{
+  font-size:0.7em;
+  font-weight:700;
+  letter-spacing:0.04em;
+  color:var(--carisma_on_dark);
+}
+
+/* Flip cards */
+.flip_hint{
+  margin-top:40px;
+  font-size:15px;
+  font-weight:700;
+  color:var(--carisma_ink);
+}
+
+.flip_hint_action{
+  color:var(--carisma_red);
+}
+
+.flips{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap:16px;
+  margin-top:16px;
+}
+
+.next{
+  margin-top:48px;
+}
+
+.closing{
+  padding-bottom:clamp(56px, 10vw, 96px);
+}

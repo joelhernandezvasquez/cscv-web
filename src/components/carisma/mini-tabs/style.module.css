@@ -1,0 +1,46 @@
+.mini_root{
+  /* design tokens (scoped to this component) */
+  --carisma_ink:#2a2523;
+  --carisma_red:#c8161d;
+
+  color:var(--carisma_ink);
+}
+
+.mini_list{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.mini_tab,
+.mini_tab_active{
+  padding:10px 20px;
+  border:1px solid var(--carisma_red);
+  border-radius:999px;
+  background:transparent;
+  font:inherit;
+  font-size:14px;
+  font-weight:700;
+  color:var(--carisma_red);
+  cursor:pointer;
+  transition:background .2s, color .2s;
+}
+
+.mini_tab:hover{
+  background:rgba(200, 22, 29, 0.08);
+}
+
+.mini_tab_active{
+  background:var(--carisma_red);
+  color:#fff;
+}
+
+.mini_tab:focus-visible,
+.mini_tab_active:focus-visible{
+  outline:2px solid var(--carisma_ink);
+  outline-offset:2px;
+}
+
+.mini_panel{
+  margin-top:20px;
+}
