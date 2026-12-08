@@ -1,0 +1,111 @@
+.tabs_root{
+  /* design tokens (scoped to this section) */
+  --carisma_ink:#2a2523;
+  --carisma_red:#c8161d;
+  --carisma_border:#e3d8cb;
+
+  margin-top:clamp(32px, 5vw, 48px);
+  color:var(--carisma_ink);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* static bar: scrolls away with the page */
+.tabs_bar{
+  background:#fff;
+  border-top:1px solid var(--carisma_border);
+  border-bottom:1px solid var(--carisma_border);
+}
+
+.tabs_bar_inner{
+  display:flex;
+  gap:12px;
+  max-width:1280px;
+  margin:0 auto;
+  padding:14px 24px;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+
+.tabs_bar_inner::-webkit-scrollbar{
+  display:none;
+}
+
+.tabs_card,
+.tabs_card_active{
+  display:flex;
+  flex:1 0 230px;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:2px;
+  padding:14px 20px;
+  border:1px solid var(--carisma_border);
+  border-radius:20px;
+  background:#fff;
+  font:inherit;
+  color:var(--carisma_ink);
+  text-align:left;
+  cursor:pointer;
+  transition:background .2s, border-color .2s, color .2s;
+}
+
+.tabs_card:hover{
+  border-color:var(--carisma_red);
+}
+
+.tabs_card_active{
+  border-color:var(--carisma_red);
+  background:var(--carisma_red);
+  color:#fff;
+}
+
+.tabs_card:focus-visible,
+.tabs_card_active:focus-visible,
+.chapter_link:focus-visible{
+  outline:2px solid var(--carisma_ink);
+  outline-offset:2px;
+}
+
+.tabs_card_numeral{
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:0.12em;
+  color:var(--carisma_red);
+}
+
+.tabs_card_active .tabs_card_numeral{
+  color:#fff;
+}
+
+.tabs_card_title{
+  font-size:19px;
+  font-weight:800;
+  letter-spacing:-0.01em;
+  line-height:1.2;
+}
+
+.tabs_card_tag{
+  font-size:13px;
+  font-weight:600;
+  opacity:0.75;
+}
+
+/* ChapterLink: red pill that jumps to another chapter */
+.chapter_link{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:14px 26px;
+  border:0;
+  border-radius:999px;
+  background:var(--carisma_red);
+  font:inherit;
+  font-size:15px;
+  font-weight:700;
+  color:#fff;
+  cursor:pointer;
+  transition:background .2s;
+}
+
+.chapter_link:hover{
+  background:var(--carisma_ink);
+}

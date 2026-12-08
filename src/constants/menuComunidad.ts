@@ -1,10 +1,5 @@
 export const menuComunidad = [
     {
-        id:'comunidad-001',
-        item:'Comunidad Siervos De Cristo Vivo',
-       link:'/construction'
-    },
-    {
         id:'historia-002',
         item:'Historia',
         link:'/historia'
@@ -12,7 +7,7 @@ export const menuComunidad = [
     {
         id:'carisma-003',
         item:'Carisma & Vocacion',
-        link:'/construction'
+        link:'/carisma-y-vocacion'
     },
     {
         id:'fundadores-004',

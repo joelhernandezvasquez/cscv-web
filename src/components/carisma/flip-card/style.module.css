@@ -1,0 +1,79 @@
+.flip_card,
+.flip_card_back{
+  /* design tokens (scoped to this component) */
+  --carisma_ink:#2a2523;
+  --carisma_red:#c8161d;
+  --carisma_gold:#f5b335;
+  --carisma_border:#e3d8cb;
+
+  display:block;
+  width:100%;
+  min-height:220px;
+  padding:28px 24px;
+  border:1px solid var(--carisma_border);
+  border-radius:20px;
+  background:#fff;
+  font:inherit;
+  color:var(--carisma_ink);
+  text-align:left;
+  cursor:pointer;
+  transition:background .25s, border-color .25s, color .25s;
+}
+
+.flip_card > span,
+.flip_card_back > span{
+  display:flex;
+  min-height:162px;
+  flex-direction:column;
+  gap:14px;
+}
+
+.flip_card > span[hidden],
+.flip_card_back > span[hidden]{
+  display:none;
+}
+
+.flip_card:hover{
+  border-color:var(--carisma_red);
+}
+
+.flip_card_back{
+  border-color:var(--carisma_ink);
+  background:var(--carisma_ink);
+  color:#fff;
+}
+
+.flip_card:focus-visible,
+.flip_card_back:focus-visible{
+  outline:2px solid var(--carisma_red);
+  outline-offset:2px;
+}
+
+.flip_kicker{
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:0.12em;
+  color:var(--carisma_red);
+}
+
+.flip_card_back .flip_kicker{
+  color:var(--carisma_gold);
+}
+
+.flip_text{
+  font-size:clamp(20px, 2.4vw, 24px);
+  font-weight:800;
+  letter-spacing:-0.01em;
+  line-height:1.25;
+}
+
+.flip_hint{
+  margin-top:auto;
+  font-size:14px;
+  font-weight:700;
+  color:#555a66;
+}
+
+.flip_card_back .flip_hint{
+  color:#e9eaee;
+}

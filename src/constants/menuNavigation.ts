@@ -15,12 +15,6 @@ export const menuNavigation:MenuNavigation[] =  [
         hasSubmenu:true,
         subItems:[
             {
-                id:'001',
-                item:'La CSCV',
-                itemEn:'The CSCV',
-                link:'/construction'
-            },
-            {
                 id:'002',
                 item:'Historia De La Comunidad',
                 itemEn:'Community History',
@@ -30,7 +24,7 @@ export const menuNavigation:MenuNavigation[] =  [
                 id:'003',
                 item:'Carisma & Vocacion',
                 itemEn:'Charism & Vocation',
-                link:'/construction'
+                link:'/carisma-y-vocacion'
             },
             {
                 id:'004',

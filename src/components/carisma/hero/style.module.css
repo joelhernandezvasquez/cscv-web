@@ -1,0 +1,55 @@
+.hero_section{
+  /* design tokens (scoped to this section) */
+  --carisma_ink:#2a2523;
+  --carisma_red:#c8161d;
+  --carisma_body:#555a66;
+
+  color:var(--carisma_ink);
+  -webkit-font-smoothing:antialiased;
+}
+
+.hero_container{
+  max-width:1280px;
+  margin:0 auto;
+  padding:clamp(48px, 8vw, 88px) 24px 0;
+  text-align:center;
+}
+
+.hero_crumbs{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px;
+  font-size:14px;
+  font-weight:700;
+  color:var(--carisma_ink);
+}
+
+.hero_crumbs a{
+  color:var(--carisma_ink);
+}
+
+.hero_crumbs a:hover{
+  color:var(--carisma_red);
+}
+
+.hero_crumb_current{
+  color:var(--carisma_red);
+}
+
+.hero_title{
+  margin:22px 0 0;
+  font-size:clamp(44px, 7vw, 96px);
+  font-weight:800;
+  letter-spacing:-0.03em;
+  line-height:1;
+  text-wrap:balance;
+}
+
+.hero_subtitle{
+  margin:18px 0 0;
+  font-size:clamp(20px, 2.2vw, 26px);
+  font-weight:700;
+  letter-spacing:-0.01em;
+  color:var(--carisma_body);
+}
