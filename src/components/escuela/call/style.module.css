@@ -1,0 +1,118 @@
+.call_section{
+  /* design tokens (scoped to this section) */
+  --escuela_ink:#2a2523;
+  --escuela_red:#c8161d;
+  --escuela_border:#e3d8cb;
+  --escuela_body:#555a66;
+
+  max-width:1280px;
+  margin:0 auto;
+  padding:clamp(56px, 8vw, 96px) 24px 0;
+  color:var(--escuela_ink);
+  scroll-margin-top:117px;
+  -webkit-font-smoothing:antialiased;
+}
+
+.call_grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap:clamp(32px, 6vw, 72px);
+  align-items:center;
+}
+
+.call_photo{
+  position:relative;
+  box-sizing:border-box;
+  width:100%;
+  max-width:440px;
+  margin:0 auto;
+  padding:0 20px 20px 0;
+}
+
+.call_photo_block{
+  position:absolute;
+  inset:32px 0 0 32px;
+  background:var(--escuela_red);
+  border-radius:0 0 120px 0;
+}
+
+.call_photo_img{
+  position:relative;
+  display:block;
+  width:100%;
+  aspect-ratio:4 / 5;
+  object-fit:cover;
+  object-position:60% 30%;
+  border-radius:0 0 110px 0;
+}
+
+.call_caption{
+  position:absolute;
+  left:12px;
+  bottom:44px;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  padding:14px 20px;
+  background:#fff;
+  border-radius:16px;
+  box-shadow:0 12px 32px rgba(42, 37, 35, .18);
+}
+
+.call_caption_name{
+  font-size:18px;
+  font-weight:800;
+  letter-spacing:-0.01em;
+}
+
+.call_caption_role{
+  font-size:13px;
+  font-weight:700;
+  color:var(--escuela_body);
+}
+
+.call_eyebrow{
+  margin:0;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--escuela_red);
+}
+
+.call_title{
+  margin:14px 0 0;
+  font-size:clamp(32px, 4.2vw, 52px);
+  font-weight:800;
+  letter-spacing:-0.03em;
+  line-height:1.05;
+  text-wrap:balance;
+}
+
+.call_ref{
+  margin:14px 0 0;
+  font-size:15px;
+  font-weight:700;
+  color:var(--escuela_red);
+}
+
+.call_text{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  max-width:780px;
+  margin-top:28px;
+  font-size:17px;
+  line-height:1.65;
+  color:var(--escuela_body);
+}
+
+.call_text p{
+  margin:0;
+}
+
+@media (min-width:960px){
+  .call_section{
+    scroll-margin-top:121px;
+  }
+}

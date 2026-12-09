@@ -1,0 +1,112 @@
+.program_section{
+  /* design tokens (scoped to this section) */
+  --escuela_navy:#16182E;
+  --escuela_gold:#f5b335;
+  --escuela_text:#F3EEE7;
+  --escuela_muted:#B9B6C8;
+
+  background:var(--escuela_navy);
+  color:var(--escuela_text);
+  scroll-margin-top:117px;
+  -webkit-font-smoothing:antialiased;
+}
+
+.program_container{
+  max-width:1280px;
+  margin:0 auto;
+  padding:clamp(64px, 8vw, 96px) 24px;
+}
+
+.program_header{
+  max-width:780px;
+}
+
+.program_eyebrow{
+  margin:0;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--escuela_gold);
+}
+
+.program_title{
+  margin:14px 0 0;
+  font-size:clamp(36px, 4.4vw, 60px);
+  font-weight:800;
+  letter-spacing:-0.03em;
+  line-height:1;
+  text-wrap:balance;
+}
+
+.program_intro{
+  margin:18px 0 0;
+  font-size:17px;
+  line-height:1.65;
+  color:var(--escuela_muted);
+}
+
+/* ---------- enrichment courses ---------- */
+.extras{
+  margin-top:clamp(64px, 8vw, 88px);
+  padding-top:48px;
+  border-top:1px solid rgba(255, 255, 255, .14);
+}
+
+.extras_title{
+  margin:0;
+  font-size:clamp(24px, 2.6vw, 30px);
+  font-weight:800;
+  letter-spacing:-0.02em;
+  line-height:1.15;
+}
+
+.extras_grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap:14px;
+  margin:28px 0 0;
+  padding:0;
+  list-style:none;
+}
+
+.extra_card{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:22px 24px;
+  background:rgba(255, 255, 255, .05);
+  border-radius:20px;
+  transition:background-color .2s ease;
+}
+
+.extra_card:hover{
+  background:rgba(255, 255, 255, .09);
+}
+
+.extra_kind{
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--escuela_gold);
+}
+
+.extra_name{
+  font-size:20px;
+  font-weight:800;
+  letter-spacing:-0.01em;
+  line-height:1.2;
+}
+
+.extra_desc{
+  font-size:15px;
+  line-height:1.5;
+  color:var(--escuela_muted);
+}
+
+@media (min-width:960px){
+  .program_section{
+    scroll-margin-top:121px;
+  }
+}
