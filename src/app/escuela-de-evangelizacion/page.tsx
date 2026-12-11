@@ -9,7 +9,8 @@ import { EscuelaQuotes } from '@/components/escuela/quotes/Quotes';
 import { EscuelaMission } from '@/components/escuela/mission/Mission';
 import { EscuelaVideo } from '@/components/escuela/video/Video';
 import { EscuelaContact } from '@/components/escuela/contact/Contact';
-import { ESCUELA_QUOTES } from '@/constants/escuela';
+import { EventList } from '@/components/ui/events-list/EventList';
+import { ESCUELA_GALLERY, ESCUELA_QUOTES, ESCUELA_VIDEOS, ESCUELA_VIDEO_POSTER } from '@/constants/escuela';
 import style from './style.module.css';
 
 const EscuelaDeEvangelizacion = () => {
@@ -23,7 +24,8 @@ const EscuelaDeEvangelizacion = () => {
       <EscuelaMethodology/>
       <EscuelaQuotes quotes={ESCUELA_QUOTES}/>
       <EscuelaMission/>
-      <EscuelaVideo/>
+      <EscuelaVideo photos={ESCUELA_GALLERY} videos={ESCUELA_VIDEOS} poster={ESCUELA_VIDEO_POSTER}/>
+      <EventList/>
       <EscuelaContact/>
     </main>
   );

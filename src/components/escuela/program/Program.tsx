@@ -1,4 +1,4 @@
-import { ESCUELA_COURSE_DESC, ESCUELA_EXTRAS, ESCUELA_LEVELS } from "@/constants/escuela";
+import { ESCUELA_COURSE_DESC, ESCUELA_LEVELS } from "@/constants/escuela";
 import { EscuelaLibrary } from "./library/Library";
 import style from "./style.module.css";
 
@@ -15,19 +15,6 @@ export const EscuelaProgram = () => {
         </div>
 
         <EscuelaLibrary levels={ESCUELA_LEVELS} courseDesc={ESCUELA_COURSE_DESC}/>
-
-        <div className={style.extras}>
-          <h3 className={style.extras_title}>Cursos y talleres de enriquecimiento</h3>
-          <ul className={style.extras_grid}>
-            {ESCUELA_EXTRAS.map(extra => (
-              <li key={extra.name} className={style.extra_card}>
-                <span className={style.extra_kind}>{extra.kind}</span>
-                <span className={style.extra_name}>{extra.name}</span>
-                <span className={style.extra_desc}>{extra.description}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
       </div>
     </section>
   );

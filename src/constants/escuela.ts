@@ -2,8 +2,9 @@ export interface EscuelaCourse    { name: string; objective: string; step?: stri
 export interface EscuelaLevel     { label: string; title: string; description: string; courses: EscuelaCourse[]; }
 export interface EscuelaPurpose   { number: string; title: string; text: string; }
 export interface EscuelaDimension { number: string; title: string; subtitle: string; points: string[]; }
-export interface EscuelaExtra     { kind: 'Curso' | 'Taller'; name: string; description: string; }
 export interface EscuelaMission   { letter: string; text: string; }
+export interface EscuelaPhoto     { src: string; alt: string; wide?: boolean; tall?: boolean; position?: string; }
+export interface EscuelaVideo     { file?: string; youtubeUrl?: string; title?: string; }
 export interface EscuelaQuote     { text: string; source: string; }
 
 // Block colors live in the program section styles (components/escuela/program), not here.
@@ -14,6 +15,7 @@ export const ESCUELA_LEVELS: EscuelaLevel[] = [
     description: 'Experimentar la salvación de Dios, mediante un encuentro personal con Jesús resucitado y una nueva efusión de Espíritu Santo, que nos haga nacer de nuevo, para vivir como hijo de Dios y herederos de su Reino.',
     courses: [
       { name: 'Felipe', objective: 'Iniciación cristiana (Kerygma)' },
+      { name: 'Isaías', objective: 'Introducción a Jesús Palabra' },
       { name: 'Emaús', objective: 'Formación en la Palabra de Dios' },
       { name: 'Jesús en los 4 Evangelios', objective: 'Formación en el Evangelio' },
       { name: 'José', objective: 'Formación en la sanación etapas evangelizador' },
@@ -26,7 +28,6 @@ export const ESCUELA_LEVELS: EscuelaLevel[] = [
       { name: 'Tobit', objective: 'Formación evangelizador en la oración' },
       { name: 'Juan', objective: 'Formación de discípulos' },
       { name: 'Pedro', objective: 'El espejo del evangelizador' },
-      { name: 'Huellas del Resucitado', objective: 'Formación para vivir en clave de pascua' },
     ],
   },
   {
@@ -42,6 +43,7 @@ export const ESCUELA_LEVELS: EscuelaLevel[] = [
       { name: 'Liturgia', objective: 'Formación en la Liturgia' },
       { name: 'A24/7', objective: 'Formación de adoradores' },
       { name: 'Bartimeo', objective: 'Formación de evangelizadores con la visión de Jesús' },
+      { name: 'Huellas del Resucitado', objective: 'Formación para vivir en clave de pascua' },
     ],
   },
   {
@@ -58,9 +60,11 @@ export const ESCUELA_LEVELS: EscuelaLevel[] = [
       { name: 'Echen las redes', objective: 'Formación de evangelizadores para una Nueva Evangelización' },
       { name: 'Quo Vadis', objective: 'Formación de evangelizadores misioneros de la misericordia' },
       { name: 'Constructores del reino', objective: 'Formación de evangelizadores con espíritu misionero' },
-      { name: 'María Estrella de la Evangelización', objective: 'Para amar e imitar a María' },
-      { name: 'Naamán', objective: 'Formación como administradores de la multiforme gracia de Dios' },
-      { name: 'Zacarías', objective: 'Formación de evangelizadores en la escucha y la confianza' },
+      { name: 'María, Estrella de la Evangelización', objective: 'Para amar e imitar a María' },
+      { name: 'María, Madre Nuestra', objective: 'Para reconocernos hijos de María' },
+      { name: 'Jacob', objective: '' },
+      { name: 'Nehemías', objective: 'Formación de evangelizadores restaurados y restauradores' },
+      { name: 'Amós', objective: 'Formación sobre la misericordia y doctrina social de la Iglesia' },
     ],
   },
 ];
@@ -122,15 +126,6 @@ export const ESCUELA_DIMENSIONS: EscuelaDimension[] = [
   },
 ];
 
-export const ESCUELA_EXTRAS: EscuelaExtra[] = [
-  { kind: 'Curso', name: 'El Poder de la Oración, Samuel, Elías y Eliseo', description: 'Para experimentar el poder de la oración.' },
-  { kind: 'Curso', name: 'Isaías', description: 'Introducción a la Palabra de Dios.' },
-  { kind: 'Curso', name: 'Perlas de la Palabra', description: 'Para conocer el tesoro que existe en la Palabra de Dios.' },
-  { kind: 'Taller', name: 'Apologética', description: 'Para la defensa de nuestra fe.' },
-  { kind: 'Taller', name: 'La Eucaristía', description: 'Presencia real de Cristo.' },
-  { kind: 'Taller', name: 'María, Madre Nuestra', description: 'Para reconocernos hijos de María.' },
-];
-
 export const ESCUELA_MISSION: EscuelaMission[] = [
   { letter: 'a', text: 'Evangelizar a los bautizados' },
   { letter: 'b', text: 'Formar evangelizadores' },
@@ -147,3 +142,24 @@ export const ESCUELA_QUOTES: EscuelaQuote[] = [
 ];
 
 export const ESCUELA_TOTAL_COURSES = ESCUELA_LEVELS.reduce((total, level) => total + level.courses.length, 0);
+
+// Galería. Add photos to public/images/escuela/ and list them here.
+// `wide` spans 2 columns, `tall` spans 2 rows, `position` is the CSS object-position.
+export const ESCUELA_GALLERY: EscuelaPhoto[] = [
+  { src: '/images/escuela/emaus.jpg', alt: 'Curso Emaús', wide: true, tall: true },
+  { src: '/images/escuela/salon1.jpg', alt: 'Estudiantes en un salón de la Escuela de Evangelización', wide: true },
+  { src: '/images/escuela/grupo1.jpg', alt: 'Foto de grupo de estudiantes de la Escuela de Evangelización', position: 'center 35%' },
+  { src: '/images/escuela/grupo2.jpg', alt: 'Grupo del curso Emaús de la Escuela de Evangelización', position: 'center 45%' },
+  { src: '/images/escuela/hero.jpg', alt: 'Escuela de Evangelización' },
+];
+
+// Videos shown in the "Video" tab. Each one is a file under public/videos/ (`file`) or a YouTube link (`youtubeUrl`).
+// `title` is optional. An empty list shows the "Próximamente" panel.
+export const ESCUELA_VIDEOS: EscuelaVideo[] = [
+  { file: '/videos/IMG_5083.mov' },
+  { file: '/videos/1ba3b417-dc40-482b-9cf8-41a1d53e8cf6.mov' },
+  { file: '/videos/da4ee66a-e04e-4e58-847c-71848f4f8c3b.MOV' },
+];
+
+// Image behind the "Próximamente" panel when there are no videos.
+export const ESCUELA_VIDEO_POSTER = '/images/escuela/emaus.jpg';
