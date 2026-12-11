@@ -44,7 +44,7 @@ export const menuNavigation:MenuNavigation[] =  [
                 id:'005',
                 item:'Escuela De Evangelizacion',
                 itemEn:'School of Evangelization',
-                link:'/construction'
+                link:'/escuela-de-evangelizacion'
             },
             {
                 id:'006',

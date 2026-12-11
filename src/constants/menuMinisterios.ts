@@ -4,7 +4,7 @@ export const menuMinisterios = [
     {
         id:'escuela-001',
         item:'Escuela De Evangelizacion',
-        link:'/construction'
+        link:'/escuela-de-evangelizacion'
     },
     {
         id:'renacer-002',

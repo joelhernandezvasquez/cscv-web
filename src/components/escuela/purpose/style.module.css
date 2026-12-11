@@ -1,0 +1,135 @@
+.purpose_section{
+  /* design tokens (scoped to this section) */
+  --escuela_ink:#2a2523;
+  --escuela_red:#c8161d;
+  --escuela_border:#e3d8cb;
+  --escuela_body:#555a66;
+
+  max-width:1280px;
+  margin:0 auto;
+  padding:clamp(64px, 8vw, 96px) 24px;
+  color:var(--escuela_ink);
+  scroll-margin-top:117px;
+  -webkit-font-smoothing:antialiased;
+}
+
+.purpose_eyebrow{
+  margin:0;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--escuela_red);
+}
+
+.purpose_title{
+  max-width:780px;
+  margin:14px 0 0;
+  font-size:clamp(36px, 4.4vw, 60px);
+  font-weight:800;
+  letter-spacing:-0.03em;
+  line-height:1;
+  text-wrap:balance;
+}
+
+.purpose_grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap:16px;
+  margin:44px 0 0;
+  padding:0;
+  list-style:none;
+}
+
+.purpose_card{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  padding:32px;
+  border-radius:28px;
+}
+
+.purpose_card_light{
+  background:#fff;
+  border:1px solid var(--escuela_border);
+}
+
+.purpose_card_red{
+  background:var(--escuela_red);
+  color:#fff;
+}
+
+.purpose_card_ink{
+  background:var(--escuela_ink);
+  color:#fff;
+}
+
+.purpose_card_head{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.purpose_number{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex:none;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  font-size:20px;
+  font-weight:800;
+}
+
+.purpose_card_light .purpose_number{
+  background:var(--escuela_red);
+  color:#fff;
+}
+
+.purpose_card_red .purpose_number{
+  background:#fff;
+  color:var(--escuela_red);
+}
+
+.purpose_card_ink .purpose_number{
+  background:#fff;
+  color:var(--escuela_ink);
+}
+
+.purpose_rule{
+  flex:1;
+  height:1px;
+  background:var(--escuela_border);
+}
+
+.purpose_card_red .purpose_rule,
+.purpose_card_ink .purpose_rule{
+  background:rgba(255, 255, 255, .3);
+}
+
+.purpose_card_title{
+  margin:0;
+  font-size:clamp(22px, 2.4vw, 26px);
+  font-weight:800;
+  letter-spacing:-0.02em;
+  line-height:1.15;
+}
+
+.purpose_card_text{
+  margin:0;
+  font-size:17px;
+  line-height:1.65;
+  color:var(--escuela_body);
+}
+
+.purpose_card_red .purpose_card_text,
+.purpose_card_ink .purpose_card_text{
+  color:rgba(255, 255, 255, .92);
+}
+
+@media (min-width:960px){
+  .purpose_section{
+    scroll-margin-top:121px;
+  }
+}
