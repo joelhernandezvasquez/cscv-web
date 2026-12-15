@@ -14,7 +14,7 @@ export const menuMinisterios = [
     {
         id:'parejas-003',
         item:'Parejas',
-        link:'/construction'
+        link:'/parejas'
     },
     {
         id:'colaboradores-004',

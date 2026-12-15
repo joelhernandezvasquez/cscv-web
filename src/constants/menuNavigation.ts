@@ -56,7 +56,7 @@ export const menuNavigation:MenuNavigation[] =  [
                 id:'007',
                 item:'Parejas',
                 itemEn:'Couples',
-                link:'/construction'
+                link:'/parejas'
             },
             {
                 id:'008',
