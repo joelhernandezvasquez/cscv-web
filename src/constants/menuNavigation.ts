@@ -50,7 +50,7 @@ export const menuNavigation:MenuNavigation[] =  [
                 id:'006',
                 item:'Retiros Renacer',
                 itemEn:'Renacer Retreats',
-                link:'/construction'
+                link:'/retiros-renacer'
             },
             {
                 id:'007',

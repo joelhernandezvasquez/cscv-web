@@ -1,0 +1,205 @@
+.healing_section{
+  /* design tokens (scoped to this section) */
+  --renacer_ink:#2a2523;
+  --renacer_red:#c8161d;
+  --renacer_cream:#f5eee6;
+  --renacer_border:#e3d8cb;
+  --renacer_body:#555a66;
+
+  background:#fff;
+  color:var(--renacer_ink);
+  scroll-margin-top:117px;
+  -webkit-font-smoothing:antialiased;
+}
+
+.healing_container{
+  max-width:1280px;
+  margin:0 auto;
+  padding:96px 24px;
+}
+
+.healing_head{
+  max-width:780px;
+}
+
+.healing_eyebrow{
+  margin:0 0 16px;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--renacer_red);
+}
+
+.healing_title{
+  margin:0 0 24px;
+  font-size:clamp(36px, 4.4vw, 60px);
+  font-weight:800;
+  letter-spacing:-0.03em;
+  line-height:1.05;
+  text-wrap:balance;
+}
+
+.healing_text{
+  margin:0;
+  font-size:19px;
+  line-height:1.7;
+  color:var(--renacer_body);
+  text-wrap:pretty;
+}
+
+.healing_pillars{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap:20px;
+  margin:64px 0 0;
+  padding:0;
+  list-style:none;
+}
+
+.healing_pillar_item{
+  display:flex;
+}
+
+.healing_pillar{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  width:100%;
+  min-height:210px;
+  padding:30px 28px;
+  border:1.5px solid var(--renacer_border);
+  border-radius:0 48px 0 48px;
+  background:#fff;
+  color:var(--renacer_ink);
+  transition:background-color .25s ease, border-color .25s ease, color .25s ease;
+}
+
+.healing_pillar:hover,
+.healing_pillar:focus-within{
+  border-color:var(--renacer_red);
+  background:var(--renacer_red);
+  color:#fff;
+}
+
+.healing_pillar_top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.healing_pillar_number{
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.12em;
+  opacity:.75;
+}
+
+.healing_pillar_icon{
+  font-size:22px;
+}
+
+.healing_pillar_title{
+  margin:0;
+  font-size:28px;
+  font-weight:800;
+  letter-spacing:-0.02em;
+  line-height:1.1;
+}
+
+.healing_pillar_text{
+  margin:0;
+  font-size:17px;
+  line-height:1.55;
+  color:var(--renacer_body);
+  transition:color .25s ease;
+}
+
+.healing_pillar:hover .healing_pillar_text,
+.healing_pillar:focus-within .healing_pillar_text{
+  color:#fff;
+}
+
+.healing_weekend{
+  margin-top:56px;
+  padding:34px 24px;
+  border-radius:28px;
+  background:var(--renacer_cream);
+}
+
+.healing_weekend_label{
+  margin:0 0 22px;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--renacer_red);
+}
+
+.healing_steps{
+  position:relative;
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0, 1fr));
+  gap:10px;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+
+.healing_steps::before{
+  content:"";
+  position:absolute;
+  top:11px;
+  left:calc(100% / 6);
+  right:calc(100% / 6);
+  height:2px;
+  background:var(--renacer_red);
+}
+
+.healing_step{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+  text-align:center;
+}
+
+.healing_step_dot{
+  width:24px;
+  height:24px;
+  border:5px solid var(--renacer_cream);
+  border-radius:50%;
+  background:var(--renacer_red);
+}
+
+.healing_step_day{
+  font-size:clamp(18px, 3.4vw, 24px);
+  font-weight:800;
+  letter-spacing:-0.01em;
+}
+
+.healing_step_detail{
+  font-size:16px;
+  line-height:1.4;
+  color:var(--renacer_body);
+}
+
+@media (min-width:600px){
+  .healing_weekend{
+    padding:34px 30px;
+  }
+}
+
+@media (min-width:960px){
+  .healing_section{
+    scroll-margin-top:121px;
+  }
+}
+
+@media (prefers-reduced-motion:reduce){
+  .healing_pillar,
+  .healing_pillar_text{
+    transition:none;
+  }
+}

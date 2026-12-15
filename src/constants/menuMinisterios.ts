@@ -9,7 +9,7 @@ export const menuMinisterios = [
     {
         id:'renacer-002',
         item:'Retiros Renacer',
-        link:'/construction'
+        link:'/retiros-renacer'
     },
     {
         id:'parejas-003',
