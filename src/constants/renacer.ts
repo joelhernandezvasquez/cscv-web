@@ -3,8 +3,6 @@ export interface RenacerPillar { number: string; icon: string; title: string; te
 export interface RenacerWeekendDay { day: string; detail: string; }
 export type RenacerGender = 'mujeres' | 'hombres';
 export interface RenacerPhoto { gender: RenacerGender; stage: 1 | 2; src: string; label: string; }
-export type RenacerTestimonialType = 'hombre' | 'mujer' | 'familia';
-export interface RenacerTestimonial { type: RenacerTestimonialType; who: string; text: string; }
 
 export const RENACER_FACTS: RenacerFact[] = [
   { value: '2', label: 'etapas: Renacer 1 y Renacer 2' },
@@ -33,14 +31,6 @@ export const RENACER_PHOTOS: RenacerPhoto[] = [
 
 export const RENACER_TOPICS: string[] = [
   'Espiritualidad',
-  'Sicología',
+  'Psicología',
   'Sanación de heridas emocionales',
-];
-
-export const RENACER_TESTIMONIALS: RenacerTestimonial[] = [
-  { type: 'hombre', who: 'Renacista hombre', text: 'El retiro Renacer ha significado el cambio que mi vida necesitaba... ha sido la fuente de donde comencé a alimentarme del Espíritu de Dios.' },
-  { type: 'mujer', who: 'Renacista mujer', text: 'Dios fue bondadoso al darme la oportunidad de reencontrarme con él a través del retiro Renacer.' },
-  { type: 'hombre', who: 'Renacista hombre', text: 'A pesar de que ya conocía al Señor y venía sirviéndole a él, el retiro Renacer me dio la oportunidad de exteriorizar recuerdos dolorosos que se mantenían ocultos por más de 30 años. La alegría que obtuve fue indescriptible.' },
-  { type: 'familia', who: 'Familia Renacista', text: 'El retiro Renacer fue el principio de una relación de matrimonio con respeto mutuo. Comenzamos a estar en comunicación permanente y con objetivos compartidos. Fue una oportunidad de cambio para ver al otro como ser humano valioso y estar unidos en el amor de Dios.' },
-  { type: 'familia', who: 'Familia Renacista', text: 'El retiro Renacer nos devolvió la alegría y la esperanza. Experimentamos la misericordia de Dios y recibimos un corazón nuevo capaz de perdonar, permitiendo así el reencuentro de nuestra familia después de un doloroso divorcio. Ha sido una bendición para nosotros y nuestro hijo.' },
 ];
