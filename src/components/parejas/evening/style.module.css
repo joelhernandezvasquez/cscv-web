@@ -1,0 +1,135 @@
+.evening_section{
+  /* design tokens (scoped to this section) */
+  --parejas_ink:#2a2523;
+  --parejas_red:#c8161d;
+  --parejas_cream:#f5eee6;
+  --parejas_border:#e3d8cb;
+  --parejas_body:#555a66;
+
+  background:var(--parejas_cream);
+  color:var(--parejas_ink);
+  scroll-margin-top:117px;
+  -webkit-font-smoothing:antialiased;
+}
+
+.evening_container{
+  display:grid;
+  grid-template-columns:minmax(0, 1fr);
+  gap:48px;
+  align-items:center;
+  max-width:1280px;
+  margin:0 auto;
+  padding:96px 24px;
+}
+
+.evening_copy{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:16px;
+  min-width:0;
+}
+
+.evening_eyebrow{
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--parejas_red);
+}
+
+.evening_title{
+  max-width:560px;
+  margin:0;
+  font-size:clamp(36px, 4.4vw, 60px);
+  font-weight:800;
+  letter-spacing:-0.03em;
+  line-height:1.05;
+  text-wrap:balance;
+}
+
+.evening_badge{
+  display:inline-flex;
+  align-items:center;
+  gap:14px;
+  margin-top:16px;
+  padding:18px 22px;
+  border-radius:20px;
+  background:#fff;
+  box-shadow:0 18px 40px rgba(42, 37, 35, .1);
+  font-size:15px;
+  font-weight:700;
+  line-height:1.3;
+}
+
+.evening_badge svg{
+  flex:none;
+}
+
+.evening_list{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+
+.evening_row{
+  display:flex;
+  gap:24px;
+  padding:22px 0;
+  border-top:1px solid var(--parejas_border);
+}
+
+.evening_row:last-child{
+  border-bottom:1px solid var(--parejas_border);
+}
+
+.evening_time{
+  flex:none;
+  width:112px;
+  font-size:18px;
+  font-weight:800;
+  color:var(--parejas_red);
+}
+
+.evening_info{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  min-width:0;
+}
+
+.evening_row_title{
+  font-size:20px;
+  font-weight:800;
+}
+
+.evening_row_detail{
+  font-size:16px;
+  line-height:1.6;
+  color:var(--parejas_body);
+}
+
+@media (max-width:479px){
+  .evening_row{
+    gap:16px;
+  }
+
+  .evening_time{
+    width:84px;
+    font-size:16px;
+  }
+}
+
+@media (min-width:960px){
+  .evening_section{
+    scroll-margin-top:121px;
+  }
+
+  .evening_container{
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+    gap:64px;
+  }
+}

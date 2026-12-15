@@ -1,0 +1,131 @@
+.contact_section{
+  /* design tokens (scoped to this section) */
+  --parejas_ink:#2a2523;
+  --parejas_gold:#f5b335;
+  --parejas_light:#e9eaee;
+
+  background:#fff;
+  color:var(--parejas_ink);
+  scroll-margin-top:117px;
+  -webkit-font-smoothing:antialiased;
+}
+
+.contact_container{
+  max-width:1280px;
+  margin:0 auto;
+  padding:96px 24px;
+}
+
+.contact_panel{
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:22px;
+  padding:clamp(40px, 6vw, 84px) clamp(20px, 5vw, 64px);
+  border-radius:28px;
+  background:var(--parejas_ink);
+  color:#fff;
+  text-align:center;
+}
+
+.contact_rings{
+  position:absolute;
+  top:-90px;
+  right:-120px;
+  opacity:.5;
+  pointer-events:none;
+}
+
+.contact_title,
+.contact_text,
+.contact_actions,
+.contact_address{
+  position:relative;
+  margin:0;
+}
+
+.contact_title{
+  font-size:clamp(36px, 4.4vw, 60px);
+  font-weight:800;
+  letter-spacing:-0.03em;
+  line-height:1.05;
+  text-wrap:balance;
+}
+
+.contact_accent{
+  color:var(--parejas_gold);
+}
+
+.contact_text{
+  max-width:560px;
+  font-size:18px;
+  line-height:1.65;
+  color:var(--parejas_light);
+}
+
+.contact_actions{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  margin-top:8px;
+}
+
+.contact_primary,
+.contact_secondary{
+  display:inline-flex;
+  max-width:100%;
+  padding:17px 30px;
+  border-radius:999px;
+  font-size:17px;
+  overflow-wrap:anywhere;
+  transition:background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.contact_primary{
+  background:var(--parejas_gold);
+  border:1.5px solid var(--parejas_gold);
+  color:var(--parejas_ink);
+  font-weight:800;
+}
+
+.contact_primary:hover{
+  background:#fff;
+  border-color:#fff;
+}
+
+.contact_secondary{
+  border:1.5px solid #fff;
+  color:#fff;
+  font-weight:700;
+}
+
+.contact_secondary:hover{
+  background:#fff;
+  color:var(--parejas_ink);
+}
+
+.contact_primary:focus-visible,
+.contact_secondary:focus-visible{
+  outline:3px solid #fff;
+  outline-offset:3px;
+}
+
+.contact_address{
+  font-size:15px;
+  color:var(--parejas_light);
+}
+
+@media (min-width:600px){
+  .contact_panel{
+    border-radius:48px;
+  }
+}
+
+@media (min-width:960px){
+  .contact_section{
+    scroll-margin-top:121px;
+  }
+}
