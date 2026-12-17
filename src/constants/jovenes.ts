@@ -124,3 +124,28 @@ export const YOUTH_GALLERY: YouthPhoto[] = [
     position: '50% 55%',
   },
 ];
+
+export interface YouthVideo {
+  src: string;
+  poster: string;
+  title: string;
+}
+
+// Videos (SPEC 20). Files live in public/videos/jovenes/, posters in public/images/jovenes/.
+export const YOUTH_VIDEOS: YouthVideo[] = [
+  {
+    src: '/videos/jovenes/video-1.mp4',
+    poster: '/images/jovenes/video-1-poster.jpg',
+    title: 'Praise and worship',
+  },
+  {
+    src: '/videos/jovenes/video-2.mp4',
+    poster: '/images/jovenes/video-2-poster.jpg',
+    title: 'Praying together',
+  },
+  {
+    src: '/videos/jovenes/video-3.mp4',
+    poster: '/images/jovenes/video-3-poster.jpg',
+    title: 'Adoration',
+  },
+];
