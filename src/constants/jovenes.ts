@@ -50,3 +50,77 @@ export const YOUTH_SOCIALS: YouthSocial[] = [
   { label: 'TikTok', href: 'https://www.tiktok.com/@cscvbkynya' },
   { label: 'Facebook', href: 'https://www.facebook.com/cscvbkynya' },
 ];
+
+export interface YouthPhoto {
+  src: string;
+  alt: string;
+  wide?: boolean;
+  tall?: boolean;
+  position?: string;
+}
+
+// Gallery photos (SPEC 19). Order matters: with 4 columns the 16 cells below (2 wide, 2 tall, 8 normal)
+// fill 4 rows exactly. Keep the total at 12 photos with 2 wide and 2 tall, or re-check the grid.
+export const YOUTH_GALLERY: YouthPhoto[] = [
+  {
+    src: '/images/jovenes/gallery-1.jpg',
+    alt: 'Kids, teens and adults kneeling in a school gym facing a stage set for adoration, with a musician playing guitar',
+    wide: true,
+    position: '50% 45%',
+  },
+  {
+    src: '/images/jovenes/gallery-2.jpg',
+    alt: 'Five young people seen from behind with their arms around each other in a prayer huddle',
+    tall: true,
+  },
+  {
+    src: '/images/jovenes/gallery-3.jpg',
+    alt: 'A smiling crowd of kids, teens and adults squeezed into a group selfie beside a birthday cake',
+  },
+  {
+    src: '/images/jovenes/gallery-4.jpg',
+    alt: 'Two men smiling at an outdoor grill while cooking burgers and hot dogs at a community cookout',
+    position: '50% 38%',
+  },
+  {
+    src: '/images/jovenes/gallery-5.jpg',
+    alt: 'A group of teens and adults posing together for a photo in a community room',
+  },
+  {
+    src: '/images/jovenes/gallery-6.jpg',
+    alt: 'Chosen members in red polo shirts posing on church steps at night, one holding a guitar case',
+    position: '50% 24%',
+  },
+  {
+    src: '/images/jovenes/gallery-9.jpg',
+    alt: 'A speaker with a microphone talking to children sitting on the floor in front of a stage with candles and a glowing monstrance',
+    tall: true,
+    position: '50% 50%',
+  },
+  {
+    src: '/images/jovenes/gallery-12.jpg',
+    alt: 'A large group of teens and leaders posing together on the grass in a courtyard, in front of a brick building and a white statue',
+    wide: true,
+    position: '50% 85%',
+  },
+  {
+    src: '/images/jovenes/gallery-7.jpg',
+    alt: 'Kids, teens and adults reaching their hands into the center of a circle on the grass',
+    position: '50% 45%',
+  },
+  {
+    src: '/images/jovenes/gallery-8.jpg',
+    alt: 'Teens praying in a circle with their arms around each other and their heads bowed',
+    position: '50% 60%',
+  },
+  {
+    src: '/images/jovenes/gallery-10.jpg',
+    alt: 'Teens and adults kneeling with raised hands in a chapel in front of the Blessed Sacrament',
+    position: '50% 55%',
+  },
+  {
+    src: '/images/jovenes/gallery-11.jpg',
+    alt: 'Chosen members in matching red polo shirts posing together inside a coffee shop',
+    position: '50% 55%',
+  },
+];
