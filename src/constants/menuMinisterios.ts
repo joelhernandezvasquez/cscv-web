@@ -24,7 +24,7 @@ export const menuMinisterios = [
     {
         id:'Jovenes-005',
         item:'Jovenes',
-        link:'/construction'
+        link:'/ministerio-de-jovenes'
     },
 
 ]

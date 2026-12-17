@@ -1,0 +1,18 @@
+.youth_page{
+  width:100%;
+  min-width:0;
+  overflow-x:clip;
+  background:#ffffff;
+  color:#16224a;
+  font-size:17px;
+  line-height:1.55;
+}
+
+.youth_page a:hover{
+  color:#c4153f;
+}
+
+.youth_page a:focus-visible{
+  outline:3px solid #ffc233;
+  outline-offset:3px;
+}

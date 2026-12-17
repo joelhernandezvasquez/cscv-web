@@ -1,0 +1,29 @@
+.welcome_section{
+  --youth_navy:#16224a;
+  --youth_yellow:#ffc233;
+  background:var(--youth_navy);
+  color:#ffffff;
+  padding:64px 20px 72px;
+  overflow:hidden;
+}
+
+.welcome_text{
+  max-width:1240px;
+  margin:0 auto;
+  font-size:clamp(46px, 10vw, 150px);
+  font-weight:800;
+  line-height:.86;
+  font-variation-settings:'wdth' 75;
+  letter-spacing:-.03em;
+}
+
+.welcome_accent{
+  display:block;
+  color:var(--youth_yellow);
+}
+
+@media (min-width:640px){
+  .welcome_section{
+    padding:88px 24px 96px;
+  }
+}

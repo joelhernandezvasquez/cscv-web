@@ -1,0 +1,259 @@
+.hero_section{
+  --youth_navy:#16224a;
+  --youth_yellow:#ffc233;
+  --youth_raspberry:#c4153f;
+  --youth_on_navy:#dde2f5;
+  --youth_on_navy_soft:#b9c2e6;
+  background:var(--youth_navy);
+  color:#ffffff;
+  overflow:hidden;
+}
+
+.hero_inner{
+  max-width:1240px;
+  margin:0 auto;
+  padding:32px 20px 64px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:24px;
+}
+
+.hero_copy{
+  flex:999 1 520px;
+  min-width:0;
+}
+
+.hero_crumbs{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:24px;
+  font-size:15px;
+  font-weight:600;
+  color:var(--youth_on_navy_soft);
+}
+
+.hero_crumbs a{
+  color:var(--youth_on_navy_soft);
+  text-decoration:none;
+}
+
+.hero_section .hero_crumbs a:hover{
+  color:#ffffff;
+}
+
+.hero_crumb_current{
+  color:var(--youth_yellow);
+}
+
+.hero_kicker{
+  margin:0 0 18px;
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--youth_yellow);
+}
+
+.hero_dot{
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:var(--youth_raspberry);
+  box-shadow:0 0 0 4px rgba(196,21,63,.3);
+  flex:none;
+}
+
+.hero_title{
+  margin:0;
+  font-size:clamp(50px, 8vw, 116px);
+  line-height:.88;
+  font-weight:800;
+  font-variation-settings:'wdth' 78;
+  letter-spacing:-.02em;
+}
+
+.hero_title_accent{
+  display:block;
+  color:var(--youth_yellow);
+}
+
+.hero_lede{
+  margin:28px 0 0;
+  max-width:36ch;
+  font-size:18px;
+  color:var(--youth_on_navy);
+}
+
+.hero_actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:34px;
+}
+
+.hero_primary,
+.hero_secondary{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  min-height:52px;
+  padding:0 26px;
+  border-radius:999px;
+  font-weight:700;
+  text-decoration:none;
+  box-sizing:border-box;
+  transition:transform .15s;
+  flex:1 1 100%;
+}
+
+.hero_primary{
+  background:var(--youth_yellow);
+  color:var(--youth_navy);
+}
+
+.hero_secondary{
+  border:2px solid #ffffff;
+  color:#ffffff;
+}
+
+.hero_primary:hover,
+.hero_secondary:hover{
+  transform:translateY(-2px);
+}
+
+/* Beat the page-level `a:hover` raspberry rule (specificity) so pills keep their colors */
+.hero_section .hero_primary:hover{
+  color:var(--youth_navy);
+}
+
+.hero_section .hero_secondary:hover{
+  color:#ffffff;
+}
+
+/* Sticker board */
+.board{
+  position:relative;
+  flex:1 1 100%;
+  height:320px;
+  max-width:360px;
+  margin:0 auto;
+}
+
+.sticker{
+  position:absolute;
+  background:#ffffff;
+  border-radius:16px;
+  padding:10px;
+  box-shadow:0 14px 0 rgba(0,0,0,.25);
+  animation:slap .55s cubic-bezier(.2,1.4,.4,1) both;
+}
+
+.sticker img{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:10px;
+}
+
+.s_flock{
+  left:0;
+  top:0;
+  width:136px;
+  rotate:-8deg;
+}
+
+.s_chosen{
+  right:0;
+  top:88px;
+  width:168px;
+  rotate:6deg;
+  animation-delay:.18s;
+}
+
+.s_date{
+  left:28px;
+  bottom:0;
+  width:112px;
+  height:112px;
+  padding:0;
+  border-radius:50%;
+  background:var(--youth_raspberry);
+  color:#ffffff;
+  display:grid;
+  place-content:center;
+  text-align:center;
+  rotate:-12deg;
+  animation-delay:.36s;
+}
+
+.s_date b{
+  font-size:38px;
+  line-height:.9;
+  font-weight:800;
+  font-variation-settings:'wdth' 75;
+}
+
+.s_date span{
+  font-size:13px;
+  font-weight:600;
+}
+
+@keyframes slap{
+  from{opacity:0; transform:scale(1.4) translateY(-24px);}
+  to{opacity:1; transform:none;}
+}
+
+@media (prefers-reduced-motion: reduce){
+  .sticker{animation:none;}
+}
+
+@media (min-width:640px){
+  .hero_inner{
+    padding:56px 24px 88px;
+    gap:48px;
+  }
+
+  .hero_crumbs{
+    margin-bottom:36px;
+  }
+
+  .hero_lede{
+    font-size:20px;
+  }
+
+  .hero_primary,
+  .hero_secondary{
+    flex:0 0 auto;
+  }
+
+  .board{
+    flex:1 1 420px;
+    height:460px;
+    max-width:520px;
+    margin:0;
+  }
+
+  .sticker{
+    border-radius:22px;
+    padding:14px;
+  }
+
+  .s_flock{width:200px;}
+  .s_chosen{width:240px; top:130px;}
+
+  .s_date{
+    left:70px;
+    width:160px;
+    height:160px;
+    padding:0;
+  }
+
+  .s_date b{font-size:54px;}
+  .s_date span{font-size:16px;}
+}
