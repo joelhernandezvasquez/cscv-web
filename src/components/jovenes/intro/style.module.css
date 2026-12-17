@@ -1,0 +1,38 @@
+.intro_section{
+  --youth_navy:#16224a;
+  --youth_body:#3a4466;
+  padding:56px 24px 40px;
+  background:#ffffff;
+  color:var(--youth_navy);
+}
+
+.intro_inner{
+  max-width:1240px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap:24px 64px;
+  align-items:start;
+}
+
+.intro_title{
+  margin:0;
+  font-size:clamp(38px, 5vw, 60px);
+  line-height:.95;
+  font-weight:800;
+  font-variation-settings:'wdth' 80;
+  letter-spacing:-.015em;
+}
+
+.intro_text{
+  margin:0;
+  max-width:60ch;
+  font-size:19px;
+  color:var(--youth_body);
+}
+
+@media (min-width:640px){
+  .intro_section{
+    padding:88px 24px 56px;
+  }
+}

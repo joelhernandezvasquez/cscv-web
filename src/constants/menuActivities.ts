@@ -18,6 +18,6 @@ export const menuActivities = [
     {
         id:'jovenes-004',
         item:'Grupo Juvenil The Chosen',
-        link:'/construction'
+        link:'/ministerio-de-jovenes#groups'
     },
 ]

@@ -28,3 +28,11 @@ export const heroFont = localFont({
     src:[{path:'../app/fonts/HankenGroteskLatinVF.woff2', weight:'400 800', style:'normal'}],
     display:'swap'
 })
+
+
+// Bricolage Grotesque (variable, latin subset, weight 400-800, width 75-100%). SIL OFL 1.1.
+// Used only by /ministerio-de-jovenes (SPEC 18). File comes from the Youth Ministry template.
+export const youthFont = localFont({
+    src:[{path:'../app/fonts/BricolageGrotesqueLatinVF.woff2', weight:'400 800', style:'normal'}],
+    display:'swap'
+})

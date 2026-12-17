@@ -1,0 +1,145 @@
+.videos_section{
+  --youth_navy:#16224a;
+  --youth_navy_deep:#0e1733;
+  --youth_yellow:#ffc233;
+  padding:64px 24px;
+  background:var(--youth_navy);
+  color:#ffffff;
+  scroll-margin-top:117px;
+}
+
+.videos_inner{
+  max-width:1240px;
+  margin:0 auto;
+}
+
+.videos_eyebrow{
+  margin:0 0 14px;
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--youth_yellow);
+}
+
+.videos_title{
+  margin:0 0 40px;
+  font-size:clamp(38px, 5vw, 60px);
+  line-height:.95;
+  font-weight:800;
+  font-variation-settings:'wdth' 80;
+  letter-spacing:-.015em;
+}
+
+.videos_grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap:24px;
+}
+
+.card{
+  min-width:0;
+}
+
+.frame{
+  position:relative;
+  display:block;
+  width:100%;
+  aspect-ratio:16 / 9;
+  margin:0;
+  padding:0;
+  border:0;
+  border-radius:16px;
+  overflow:hidden;
+  background:var(--youth_navy_deep);
+}
+
+.frame_button{
+  cursor:pointer;
+  color:inherit;
+  font:inherit;
+}
+
+.frame_button:focus-visible{
+  outline:3px solid var(--youth_yellow);
+  outline-offset:3px;
+}
+
+.poster{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.player{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  background:#000000;
+}
+
+.play{
+  position:absolute;
+  top:50%;
+  left:50%;
+  width:72px;
+  height:72px;
+  margin:-36px 0 0 -36px;
+  border-radius:50%;
+  background:var(--youth_yellow);
+  color:var(--youth_navy);
+  display:grid;
+  place-content:center;
+  box-shadow:0 8px 0 rgba(0,0,0,.25);
+  transition:transform .15s;
+}
+
+.play svg{
+  margin-left:3px;
+}
+
+.frame_button:hover .play{
+  transform:scale(1.06);
+}
+
+.error{
+  position:absolute;
+  inset:0;
+  display:grid;
+  place-content:center;
+  padding:16px;
+  background:rgba(14,23,51,.88);
+  color:#ffffff;
+  font-weight:700;
+  text-align:center;
+}
+
+.card_title{
+  margin:14px 0 0;
+  font-size:20px;
+  font-weight:700;
+  line-height:1.2;
+}
+
+@media (prefers-reduced-motion: reduce){
+  .play{transition:none;}
+  .frame_button:hover .play{transform:none;}
+}
+
+@media (min-width:640px){
+  .videos_section{
+    padding:96px 24px;
+  }
+
+  .frame{
+    border-radius:24px;
+  }
+}
+
+@media (min-width:960px){
+  .videos_section{
+    scroll-margin-top:121px;
+  }
+}

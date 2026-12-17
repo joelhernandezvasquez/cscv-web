@@ -62,7 +62,7 @@ export const menuNavigation:MenuNavigation[] =  [
                 id:'008',
                 item:'Ministerio De Los Jovenes',
                 itemEn:'Youth Ministry',
-                link:'/construction'
+                link:'/ministerio-de-jovenes'
             },
             {
                 id:'009',
@@ -107,7 +107,7 @@ export const menuNavigation:MenuNavigation[] =  [
                 id:'0013',
                 item:'Grupo Juvenil The Chosen',
                 itemEn:'The Chosen Youth Group',
-                link:'/construction'
+                link:'/ministerio-de-jovenes#groups'
             },
         ]
     },
