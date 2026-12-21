@@ -134,7 +134,7 @@ export const menuNavigation:MenuNavigation[] =  [
                 id:'00014',
                 item:'Lectura Del Dia',
                 itemEn:'Daily Reading',
-                link:'https://cscvmiami.org/LecturaDia.aspx'
+                link:'/oracion/lectura-del-dia'
             },
             {
                 id:'00015',
