@@ -128,7 +128,7 @@ export const menuNavigation:MenuNavigation[] =  [
                 id:'00013',
                 item:'Consagracion',
                 itemEn:'Consecration',
-                link:'https://cscvmiami.org/Consagracion.aspx'
+                link:'/oracion/consagracion'
             },
             {
                 id:'00014',

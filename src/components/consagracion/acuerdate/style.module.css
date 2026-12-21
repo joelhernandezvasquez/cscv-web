@@ -1,0 +1,135 @@
+.acuerdate_section{
+  /* design tokens (scoped to this section) */
+  --consagracion_ink:#2a2523;
+  --consagracion_red:#c8161d;
+  --consagracion_gold:#f5b335;
+  --consagracion_light:#e9eaee;
+
+  background:#fff;
+  color:var(--consagracion_ink);
+  scroll-margin-top:117px;
+  -webkit-font-smoothing:antialiased;
+}
+
+.acuerdate_inner{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:flex-start;
+  justify-content:center;
+  gap:40px;
+  max-width:1280px;
+  margin:0 auto;
+  padding:40px 20px 64px;
+}
+
+.acuerdate_copy{
+  flex:1 1 480px;
+  max-width:580px;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:22px;
+}
+
+.acuerdate_kicker{
+  margin:0;
+  color:var(--consagracion_red);
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+
+.acuerdate_title{
+  margin:0;
+  font-size:clamp(36px, 4.4vw, 48px);
+  font-weight:800;
+  line-height:1.05;
+  letter-spacing:-.03em;
+  text-wrap:balance;
+}
+
+.acuerdate_prayer{
+  display:flex;
+  flex-direction:column;
+  gap:22px;
+  font-size:clamp(19px, 1.8vw, 24px);
+  font-weight:500;
+  line-height:1.55;
+}
+
+.acuerdate_prayer p{
+  margin:0;
+}
+
+.acuerdate_prayer br{
+  display:none;
+}
+
+.acuerdate_prayer .acuerdate_amen{
+  color:var(--consagracion_red);
+  font-size:28px;
+  font-weight:800;
+}
+
+.acuerdate_aside{
+  flex:1 1 340px;
+  max-width:420px;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:20px;
+  padding:28px 20px;
+  border-radius:20px;
+  background:var(--consagracion_ink);
+  color:#fff;
+  text-align:center;
+}
+
+.acuerdate_image{
+  display:block;
+  width:100%;
+  aspect-ratio:435 / 514;
+  object-fit:cover;
+  border:1px solid var(--consagracion_gold);
+  border-radius:18px;
+}
+
+.acuerdate_label{
+  margin:0;
+  color:var(--consagracion_gold);
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+
+.acuerdate_invocation{
+  margin:0;
+  font-size:clamp(24px, 2.4vw, 30px);
+  font-weight:700;
+  line-height:1.2;
+}
+
+@media (min-width:600px){
+  .acuerdate_inner{
+    gap:56px;
+    padding:64px 24px 96px;
+  }
+
+  .acuerdate_aside{
+    padding:40px 32px;
+    border-radius:28px;
+  }
+
+  .acuerdate_prayer br{
+    display:inline;
+  }
+}
+
+@media (min-width:960px){
+  .acuerdate_section{
+    scroll-margin-top:121px;
+  }
+}
