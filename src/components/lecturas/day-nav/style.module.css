@@ -1,0 +1,112 @@
+.nav{
+  --lecturas_ink:#2a2523;
+  --lecturas_red:#c8161d;
+  --lecturas_cream:#f5eee6;
+  --lecturas_border:#e3d8cb;
+
+  display:flex;
+  align-items:center;
+  gap:8px;
+  max-width:100%;
+  min-width:0;
+}
+
+.nav_arrow{
+  flex:0 0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:44px;
+  height:44px;
+  border:1px solid var(--lecturas_border);
+  border-radius:50%;
+  background:#fff;
+  color:var(--lecturas_ink);
+}
+
+a.nav_arrow:hover{
+  border-color:var(--lecturas_red);
+  color:var(--lecturas_red);
+}
+
+.nav_week{
+  display:flex;
+  gap:6px;
+  min-width:0;
+  padding:6px;
+  border:1px solid var(--lecturas_border);
+  border-radius:18px;
+  background:#fff;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+
+.nav_week::-webkit-scrollbar{
+  display:none;
+}
+
+.nav_day{
+  flex:0 0 auto;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:3px;
+  width:52px;
+  min-height:64px;
+  border-radius:12px;
+  color:var(--lecturas_ink);
+  text-decoration:none;
+}
+
+a.nav_day:hover{
+  background:var(--lecturas_cream);
+}
+
+.nav_day_selected,
+a.nav_day_selected:hover{
+  background:var(--lecturas_red);
+  color:#fff;
+}
+
+.nav_short{
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.06em;
+}
+
+.nav_number{
+  font-size:20px;
+  font-weight:800;
+  line-height:1;
+}
+
+.nav_dot{
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:transparent;
+}
+
+.nav_dot_today{
+  background:var(--lecturas_red);
+}
+
+.nav_day_selected .nav_dot_today{
+  background:#fff;
+}
+
+.nav_disabled{
+  opacity:.35;
+  cursor:not-allowed;
+}
+
+.nav_arrow:focus-visible,
+.nav_day:focus-visible{
+  outline:3px solid var(--lecturas_red);
+  outline-offset:3px;
+}
+
+.nav_day_selected:focus-visible{
+  outline-color:var(--lecturas_ink);
+}

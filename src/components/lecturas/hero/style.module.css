@@ -1,0 +1,129 @@
+.hero_section{
+  /* design tokens (scoped to this section) */
+  --lecturas_ink:#2a2523;
+  --lecturas_red:#c8161d;
+  --lecturas_cream:#f5eee6;
+  --lecturas_border:#e3d8cb;
+  --lecturas_body:#555a66;
+
+  background:var(--lecturas_cream);
+  color:var(--lecturas_ink);
+  scroll-margin-top:117px;
+  -webkit-font-smoothing:antialiased;
+}
+
+.hero_inner{
+  max-width:1280px;
+  margin:0 auto;
+  padding:32px 20px 28px;
+}
+
+.hero_crumbs{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+  font-size:14px;
+  font-weight:700;
+  color:var(--lecturas_body);
+}
+
+.hero_crumbs a{
+  color:var(--lecturas_body);
+}
+
+.hero_crumbs a:hover{
+  color:var(--lecturas_red);
+}
+
+.hero_crumb_current{
+  color:var(--lecturas_ink);
+}
+
+.hero_row{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:28px;
+  margin-top:22px;
+}
+
+.hero_copy{
+  flex:1 1 420px;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:12px;
+}
+
+.hero_day_pill{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:6px 12px;
+  border:1px solid var(--lecturas_border);
+  border-radius:999px;
+  background:#fff;
+  font-size:13px;
+  font-weight:700;
+}
+
+.hero_day_dot{
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:var(--lecturas_red);
+}
+
+.hero_title{
+  margin:0;
+  font-size:clamp(40px, 5.2vw, 68px);
+  font-weight:800;
+  line-height:1.02;
+  letter-spacing:-.03em;
+}
+
+.hero_date{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:10px;
+  margin:0;
+  font-size:18px;
+  color:var(--lecturas_body);
+}
+
+.hero_date strong{
+  color:var(--lecturas_ink);
+  font-weight:700;
+}
+
+.hero_today{
+  padding:3px 10px;
+  border-radius:999px;
+  background:var(--lecturas_red);
+  color:#fff;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+
+.hero_crumbs a:focus-visible{
+  outline:3px solid var(--lecturas_red);
+  outline-offset:3px;
+}
+
+@media (min-width:600px){
+  .hero_inner{
+    padding:48px 24px 40px;
+  }
+}
+
+@media (min-width:960px){
+  .hero_section{
+    scroll-margin-top:121px;
+  }
+}

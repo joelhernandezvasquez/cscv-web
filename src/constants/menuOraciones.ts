@@ -8,7 +8,7 @@ export const menuOraciones = [
     {
         id:'lectura-002',
         item:'Lecturas de hoy',
-        link:'https://cscvmiami.org/LecturaDia.aspx'
+        link:'/oracion/lectura-del-dia'
     },
     {
         id:'liturgias-003',

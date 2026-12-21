@@ -1,0 +1,69 @@
+.error_section{
+  --lecturas_ink:#2a2523;
+  --lecturas_red:#c8161d;
+  --lecturas_border:#e3d8cb;
+  --lecturas_body:#555a66;
+
+  max-width:1280px;
+  margin:0 auto;
+  padding:24px 20px 64px;
+  color:var(--lecturas_ink);
+}
+
+.error_card{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:14px;
+  padding:28px 24px;
+  border:1px solid var(--lecturas_border);
+  border-radius:20px;
+  background:#fff;
+}
+
+.error_title{
+  margin:0;
+  font-size:clamp(24px, 2.6vw, 32px);
+  font-weight:800;
+  line-height:1.15;
+  letter-spacing:-.02em;
+}
+
+.error_text{
+  margin:0;
+  font-size:17px;
+  line-height:1.6;
+  color:var(--lecturas_body);
+}
+
+.error_link{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:0 20px;
+  border-radius:999px;
+  background:var(--lecturas_red);
+  color:#fff;
+  font-size:15px;
+  font-weight:700;
+  text-decoration:none;
+}
+
+.error_link:hover{
+  background:#a8121a;
+}
+
+.error_link:focus-visible{
+  outline:3px solid var(--lecturas_red);
+  outline-offset:3px;
+}
+
+@media (min-width:600px){
+  .error_section{
+    padding:32px 24px 96px;
+  }
+
+  .error_card{
+    padding:40px;
+  }
+}
