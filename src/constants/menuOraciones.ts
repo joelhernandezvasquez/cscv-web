@@ -3,7 +3,7 @@ export const menuOraciones = [
     {
         id:'consagracion-001',
         item:'Consagracion',
-        link:'https://cscvmiami.org/Consagracion.aspx'
+        link:'/oracion/consagracion'
     },
     {
         id:'lectura-002',
