@@ -140,7 +140,7 @@ export const menuNavigation:MenuNavigation[] =  [
                 id:'00015',
                 item:'Liturgias De Las Horas',
                 itemEn:'Liturgy of the Hours',
-                link:'https://cscvmiami.org/LiturgiaHoras.aspx'
+                link:'/oracion/liturgia-de-las-horas'
             },
             {
                 id:'00016',

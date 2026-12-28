@@ -9,6 +9,7 @@ const NAMED_ENTITIES: Record<string, string> = {
   iexcl: '¡', iquest: '¿', laquo: '«', raquo: '»',
   ldquo: '“', rdquo: '”', lsquo: '‘', rsquo: '’',
   mdash: '—', ndash: '–', hellip: '…', middot: '·',
+  agrave: 'à', egrave: 'è', iuml: 'ï', ccedil: 'ç', ordf: 'ª', ordm: 'º', deg: '°',
 };
 
 export const decodeEntities = (value: string): string =>

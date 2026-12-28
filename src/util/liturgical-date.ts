@@ -17,19 +17,25 @@ export const shiftDate = (iso: string, days: number): string => {
   return toIso(date);
 };
 
-export const getDateBounds = (today: string): { min: string; max: string } => ({
-  min: shiftDate(today, -MAX_DAYS_FROM_TODAY),
-  max: shiftDate(today, MAX_DAYS_FROM_TODAY),
+export const getDateBounds = (
+  today: string,
+  maxDays = MAX_DAYS_FROM_TODAY
+): { min: string; max: string } => ({
+  min: shiftDate(today, -maxDays),
+  max: shiftDate(today, maxDays),
 });
 
 // A missing, malformed or out-of-range value falls back to today.
-export const parseFecha = (value: string | string[] | undefined): string => {
+export const parseFecha = (
+  value: string | string[] | undefined,
+  maxDays = MAX_DAYS_FROM_TODAY
+): string => {
   const today = getTodayNY();
   const raw = Array.isArray(value) ? value[0] : value;
   if (!raw || !ISO_DATE.test(raw)) return today;
   const date = toDate(raw);
   if (Number.isNaN(date.getTime()) || toIso(date) !== raw) return today;
-  const { min, max } = getDateBounds(today);
+  const { min, max } = getDateBounds(today, maxDays);
   if (raw < min || raw > max) return today;
   return raw;
 };

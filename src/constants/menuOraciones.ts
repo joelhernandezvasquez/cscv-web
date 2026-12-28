@@ -13,7 +13,7 @@ export const menuOraciones = [
     {
         id:'liturgias-003',
         item:'Liturgias de las horas',
-        link:'https://cscvmiami.org/LiturgiaHoras.aspx'
+        link:'/oracion/liturgia-de-las-horas'
     },
     {
         id:'rosario-004',

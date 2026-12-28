@@ -1,0 +1,298 @@
+.reader{
+  /* design tokens (scoped to this component) */
+  --liturgia_ink:#2a2523;
+  --liturgia_red:#c8161d;
+  --liturgia_cream:#f5eee6;
+  --liturgia_border:#e3d8cb;
+  --liturgia_body:#555a66;
+}
+
+/* tools row */
+.tools{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:14px 20px;
+  border-top:1px solid var(--liturgia_border);
+  border-bottom:1px solid var(--liturgia_border);
+}
+
+.tools_progress{
+  font-size:13px;
+  color:var(--liturgia_body);
+}
+
+.tools_actions{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+}
+
+.size_group{
+  display:flex;
+  border:1px solid var(--liturgia_border);
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.size_btn{
+  width:44px;
+  height:40px;
+  border:0;
+  background:#fff;
+  color:var(--liturgia_ink);
+  font:inherit;
+  font-size:13px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.size_btn + .size_btn{
+  border-left:1px solid var(--liturgia_border);
+}
+
+.size_btn_large{
+  font-size:17px;
+}
+
+.size_btn:hover:not(:disabled){
+  background:var(--liturgia_cream);
+}
+
+.size_btn:disabled{
+  opacity:.35;
+  cursor:not-allowed;
+}
+
+.toggle_btn,
+.share_btn{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  height:40px;
+  padding:0 14px;
+  border:1px solid var(--liturgia_border);
+  border-radius:12px;
+  background:#fff;
+  color:var(--liturgia_ink);
+  font:inherit;
+  font-size:14px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.toggle_btn:hover,
+.share_btn:hover{
+  border-color:var(--liturgia_red);
+  color:var(--liturgia_red);
+}
+
+/* steps */
+.sheet{
+  padding:8px 20px 28px;
+}
+
+.steps{
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+
+.step{
+  display:grid;
+  grid-template-columns:32px minmax(0, 1fr);
+  column-gap:12px;
+}
+
+.step + .step{
+  border-top:1px solid var(--liturgia_border);
+}
+
+.step_mark{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:32px;
+  height:32px;
+  margin-top:20px;
+  border:1px solid var(--liturgia_border);
+  border-radius:50%;
+  background:#fff;
+  color:var(--liturgia_body);
+  font-size:14px;
+  font-weight:700;
+}
+
+.step_mark_open{
+  border-color:var(--liturgia_red);
+  color:var(--liturgia_red);
+}
+
+.step_mark_done{
+  border-color:var(--liturgia_red);
+  background:var(--liturgia_red);
+  color:#fff;
+}
+
+.step_main{
+  min-width:0;
+}
+
+.step_heading{
+  margin:0;
+}
+
+.step_btn{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  width:100%;
+  min-height:72px;
+  padding:14px 0;
+  border:0;
+  background:none;
+  color:var(--liturgia_ink);
+  font:inherit;
+  text-align:left;
+  cursor:pointer;
+  scroll-margin-top:125px;
+}
+
+.step_text{
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  min-width:0;
+}
+
+.step_kicker{
+  color:var(--liturgia_body);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+
+.step_title{
+  font-size:19px;
+  font-weight:700;
+  line-height:1.3;
+  overflow-wrap:anywhere;
+}
+
+.step_sign{
+  flex:0 0 auto;
+  color:var(--liturgia_body);
+  font-size:24px;
+  line-height:1;
+}
+
+.step_body{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:14px;
+  padding:2px 0 28px;
+  line-height:1.7;
+  overflow-wrap:break-word;
+  animation:liturgia_fadeup .35s ease;
+}
+
+.step_body p{
+  margin:0;
+}
+
+.verse{
+  white-space:pre-line;
+}
+
+.subheading{
+  margin-top:6px;
+  font-weight:800;
+}
+
+.marker{
+  color:var(--liturgia_red);
+  font-weight:700;
+}
+
+.next_btn{
+  min-height:46px;
+  padding:0 20px;
+  border:0;
+  border-radius:12px;
+  background:var(--liturgia_ink);
+  color:#fff;
+  font:inherit;
+  font-size:15px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.next_btn:hover{
+  background:#443c38;
+}
+
+.amen{
+  margin-top:14px;
+  padding:22px 24px;
+  border-radius:16px;
+  background:var(--liturgia_cream);
+  scroll-margin-top:125px;
+}
+
+.amen_title{
+  margin:0;
+  color:var(--liturgia_red);
+  font-size:22px;
+  font-weight:800;
+}
+
+.amen_text{
+  margin:4px 0 0;
+  font-size:17px;
+}
+
+/* focus */
+.size_btn:focus-visible,
+.toggle_btn:focus-visible,
+.share_btn:focus-visible,
+.step_btn:focus-visible,
+.next_btn:focus-visible,
+.amen:focus-visible{
+  outline:3px solid var(--liturgia_red);
+  outline-offset:3px;
+}
+
+/* the size group clips outlines drawn outside it */
+.size_btn:focus-visible{
+  outline-offset:-3px;
+}
+
+@keyframes liturgia_fadeup{
+  from{ opacity:0; transform:translateY(8px); }
+  to{ opacity:1; transform:none; }
+}
+
+@media (prefers-reduced-motion:reduce){
+  .step_body{ animation:none; }
+}
+
+@media (min-width:600px){
+  .tools{
+    padding:14px clamp(24px, 4vw, 44px);
+  }
+
+  .sheet{
+    padding:8px clamp(24px, 4vw, 44px) 34px;
+  }
+
+  .step{
+    grid-template-columns:36px minmax(0, 1fr);
+    column-gap:18px;
+  }
+}

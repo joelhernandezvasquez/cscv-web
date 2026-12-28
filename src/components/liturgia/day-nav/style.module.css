@@ -1,0 +1,113 @@
+.nav{
+  --liturgia_ink:#2a2523;
+  --liturgia_red:#c8161d;
+  --liturgia_cream:#f5eee6;
+  --liturgia_border:#e3d8cb;
+
+  display:flex;
+  align-items:center;
+  gap:8px;
+  max-width:100%;
+  min-width:0;
+}
+
+.nav_arrow{
+  flex:0 0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:44px;
+  height:44px;
+  border:1px solid var(--liturgia_border);
+  border-radius:50%;
+  background:#fff;
+  color:var(--liturgia_ink);
+}
+
+a.nav_arrow:hover{
+  border-color:var(--liturgia_red);
+  color:var(--liturgia_red);
+}
+
+.nav_week{
+  display:flex;
+  gap:6px;
+  min-width:0;
+  padding:6px;
+  border:1px solid var(--liturgia_border);
+  border-radius:18px;
+  background:#fff;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+
+.nav_week::-webkit-scrollbar{
+  display:none;
+}
+
+.nav_day{
+  flex:0 0 auto;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:3px;
+  width:52px;
+  min-height:64px;
+  border:1px solid transparent;
+  border-radius:12px;
+  color:var(--liturgia_ink);
+  text-decoration:none;
+}
+
+a.nav_day:hover{
+  background:var(--liturgia_cream);
+}
+
+.nav_day_selected,
+a.nav_day_selected:hover{
+  background:var(--liturgia_red);
+  color:#fff;
+}
+
+.nav_short{
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.06em;
+}
+
+.nav_number{
+  font-size:20px;
+  font-weight:800;
+  line-height:1;
+}
+
+.nav_dot{
+  width:6px;
+  height:6px;
+  border-radius:50%;
+}
+
+.nav_day_today{
+  border-color:var(--liturgia_red);
+}
+
+/* !important beats the inline liturgical color on the red background */
+.nav_day_selected .nav_dot{
+  background:#fff !important;
+}
+
+.nav_disabled{
+  opacity:.35;
+  cursor:not-allowed;
+}
+
+.nav_arrow:focus-visible,
+.nav_day:focus-visible{
+  outline:3px solid var(--liturgia_red);
+  outline-offset:3px;
+}
+
+.nav_day_selected:focus-visible{
+  outline-color:var(--liturgia_ink);
+}
