@@ -1,0 +1,187 @@
+.board{
+  /* design tokens (scoped to this section) */
+  --liturgia_ink:#2a2523;
+  --liturgia_red:#c8161d;
+  --liturgia_cream:#f5eee6;
+  --liturgia_border:#e3d8cb;
+  --liturgia_body:#555a66;
+
+  display:flex;
+  flex-wrap:wrap;
+  align-items:flex-start;
+  gap:28px;
+  max-width:1280px;
+  margin:0 auto;
+  padding:24px 20px 64px;
+  color:var(--liturgia_ink);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* article card */
+.article{
+  flex:999 1 560px;
+  min-width:0;
+  border:1px solid var(--liturgia_border);
+  border-radius:20px;
+  background:#fff;
+  overflow:hidden;
+  scroll-margin-top:117px;
+}
+
+.tabs{
+  position:relative;
+  display:flex;
+  gap:4px;
+  padding:10px;
+  border-bottom:1px solid var(--liturgia_border);
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+
+.tabs::-webkit-scrollbar{
+  display:none;
+}
+
+.tab{
+  flex:0 0 auto;
+  min-height:44px;
+  padding:0 18px;
+  border:0;
+  border-radius:12px;
+  background:transparent;
+  color:var(--liturgia_body);
+  font:inherit;
+  font-size:14px;
+  font-weight:700;
+  white-space:nowrap;
+  display:flex;
+  align-items:center;
+  text-decoration:none;
+  transition:background-color .2s, color .2s;
+}
+
+.tab:hover{
+  background:var(--liturgia_cream);
+}
+
+.tab_selected,
+.tab_selected:hover{
+  background:var(--liturgia_ink);
+  color:#fff;
+}
+
+/* hour heading */
+.heading{
+  padding:28px 20px 24px;
+}
+
+.heading_time{
+  margin:0;
+  color:var(--liturgia_red);
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+}
+
+.heading_title{
+  margin:8px 0 6px;
+  font-size:clamp(30px, 3.2vw, 40px);
+  font-weight:800;
+  line-height:1.1;
+  letter-spacing:-.02em;
+}
+
+.heading_text{
+  max-width:58ch;
+  margin:0;
+  font-size:17px;
+  line-height:1.5;
+  color:var(--liturgia_body);
+}
+
+/* footer bar */
+.footer_bar{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:12px;
+  padding:16px 20px;
+  border-top:1px solid var(--liturgia_border);
+  background:var(--liturgia_cream);
+}
+
+.footer_prev,
+.footer_next{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:0 16px;
+  border-radius:12px;
+  font:inherit;
+  font-size:14px;
+  font-weight:700;
+  text-decoration:none;
+}
+
+.footer_prev{
+  border:1px solid var(--liturgia_border);
+  background:#fff;
+  color:var(--liturgia_ink);
+}
+
+.footer_prev:hover{
+  border-color:var(--liturgia_red);
+  color:var(--liturgia_red);
+}
+
+.footer_next{
+  border:0;
+  background:var(--liturgia_ink);
+  color:#fff;
+}
+
+.footer_next:hover{
+  background:#443c38;
+}
+
+/* focus */
+.tab:focus-visible,
+.footer_prev:focus-visible,
+.footer_next:focus-visible{
+  outline:3px solid var(--liturgia_red);
+  outline-offset:3px;
+}
+
+/* the tab row clips outlines drawn outside it */
+.tab:focus-visible{
+  outline-offset:-3px;
+}
+
+.tab_selected:focus-visible{
+  outline-color:#fff;
+}
+
+@media (prefers-reduced-motion:reduce){
+  .tab{ transition:none; }
+}
+
+@media (min-width:600px){
+  .board{
+    padding:32px 24px 96px;
+  }
+
+  .article{
+    border-radius:24px;
+  }
+
+  .heading{
+    padding:38px clamp(24px, 4vw, 44px) 26px;
+  }
+}
+
+@media (min-width:960px){
+  .article{
+    scroll-margin-top:121px;
+  }
+}

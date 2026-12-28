@@ -1,0 +1,235 @@
+.year_section{
+  /* design tokens (scoped to this section) */
+  --liturgia_ink:#2a2523;
+  --liturgia_red:#c8161d;
+  --liturgia_cream:#f5eee6;
+  --liturgia_border:#e3d8cb;
+  --liturgia_body:#555a66;
+
+  background:var(--liturgia_cream);
+  color:var(--liturgia_ink);
+  scroll-margin-top:117px;
+  -webkit-font-smoothing:antialiased;
+}
+
+.year_inner{
+  max-width:1280px;
+  margin:0 auto;
+  padding:48px 20px 56px;
+}
+
+.eyebrow{
+  margin:0;
+  color:var(--liturgia_red);
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+}
+
+.title{
+  margin:8px 0 10px;
+  font-size:clamp(32px, 3.6vw, 46px);
+  font-weight:800;
+  line-height:1.1;
+  letter-spacing:-.02em;
+}
+
+.intro{
+  max-width:60ch;
+  margin:0 0 34px;
+  font-size:18px;
+  line-height:1.5;
+}
+
+/* proportional bar */
+.timeline{
+  position:relative;
+  padding-top:34px;
+}
+
+.marker{
+  position:absolute;
+  top:0;
+  padding:2px 10px;
+  border-radius:999px;
+  background:var(--liturgia_ink);
+  color:#fff;
+  font-size:12px;
+  font-weight:700;
+  white-space:nowrap;
+}
+
+.needle{
+  position:absolute;
+  z-index:1;
+  top:22px;
+  width:3px;
+  height:44px;
+  border-radius:2px;
+  background:var(--liturgia_ink);
+}
+
+.bar{
+  display:flex;
+  gap:3px;
+  height:26px;
+  border-radius:13px;
+  overflow:hidden;
+}
+
+.segment{
+  opacity:.5;
+}
+
+.segment_chosen{
+  opacity:1;
+}
+
+/* season buttons */
+.seasons{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:24px;
+}
+
+.season{
+  display:flex;
+  flex:1 1 150px;
+  align-items:center;
+  gap:11px;
+  min-height:60px;
+  padding:8px 16px;
+  border:1px solid var(--liturgia_border);
+  border-radius:14px;
+  background:#fff;
+  color:var(--liturgia_ink);
+  font:inherit;
+  text-align:left;
+  cursor:pointer;
+}
+
+.season:hover{
+  border-color:var(--liturgia_ink);
+}
+
+.season_chosen{
+  border-color:var(--liturgia_ink);
+  background:var(--liturgia_ink);
+  color:#fff;
+}
+
+.dot{
+  flex:0 0 auto;
+  width:12px;
+  height:12px;
+  border-radius:50%;
+}
+
+.season_text{
+  display:flex;
+  flex-direction:column;
+}
+
+.season_name{
+  font-size:15px;
+  font-weight:700;
+}
+
+.season_dates{
+  font-size:13px;
+}
+
+/* chosen season card */
+.card{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px 48px;
+  margin-top:20px;
+  padding:24px 20px;
+  border:1px solid var(--liturgia_border);
+  border-radius:20px;
+  background:#fff;
+}
+
+.card_head{
+  display:flex;
+  flex:1 1 260px;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.card_title{
+  margin:0;
+  font-size:30px;
+  font-weight:800;
+  line-height:1.15;
+}
+
+.card_meta{
+  margin:8px 0 18px;
+  font-size:16px;
+  line-height:1.5;
+  color:var(--liturgia_body);
+}
+
+.card_link{
+  display:inline-flex;
+  align-items:center;
+  min-height:46px;
+  padding:0 20px;
+  border-radius:12px;
+  background:var(--liturgia_red);
+  color:#fff;
+  font-size:15px;
+  font-weight:700;
+  text-decoration:none;
+}
+
+.card_link:hover{
+  background:#a8121a;
+}
+
+.card_body{
+  flex:2 1 380px;
+  min-width:0;
+}
+
+.card_description{
+  max-width:62ch;
+  margin:0;
+  font-size:19px;
+  line-height:1.65;
+}
+
+.card_office{
+  max-width:62ch;
+  margin:16px 0 0;
+  font-size:16px;
+  line-height:1.6;
+  color:var(--liturgia_body);
+}
+
+.season:focus-visible,
+.card_link:focus-visible{
+  outline:3px solid var(--liturgia_red);
+  outline-offset:3px;
+}
+
+@media (min-width:600px){
+  .year_inner{
+    padding:64px 24px 72px;
+  }
+
+  .card{
+    padding:32px;
+    border-radius:24px;
+  }
+}
+
+@media (min-width:960px){
+  .year_section{
+    scroll-margin-top:121px;
+  }
+}

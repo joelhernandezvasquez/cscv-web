@@ -5,8 +5,12 @@ import style from "./style.module.css";
 
 const urlOf = (id: string): string => menuOraciones.find((entry) => entry.id === id)?.link ?? "";
 
-const MORE_LINKS = [
+const INTERNAL_LINKS = [
+  { label: "Consagración", href: "/oracion/consagracion" },
   { label: "Liturgia de las horas", href: urlOf("liturgias-003") },
+];
+
+const MORE_LINKS = [
   { label: "Santo Rosario", href: urlOf("rosario-004") },
   { label: "Oración por los enfermos", href: urlOf("enfermos-005") },
 ];
@@ -29,9 +33,11 @@ export const LecturasAside = () => {
       <div className={style.more}>
         <h3 className={style.more_title}>Más en Oración</h3>
         <div className={style.more_list}>
-          <Link className={style.more_link} href="/oracion/consagracion">
-            Consagración <span aria-hidden="true">→</span>
-          </Link>
+          {INTERNAL_LINKS.map((link) => (
+            <Link key={link.label} className={style.more_link} href={link.href}>
+              {link.label} <span aria-hidden="true">→</span>
+            </Link>
+          ))}
           {MORE_LINKS.map((link) => (
             <a
               key={link.label}
